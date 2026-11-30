@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Assistant | ShopMate AI</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/chatbot.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+
+    <script type="module" src="../js/main.js"></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar container">
+            <a href="../index.html" class="logo">ShopMate AI</a>
+
+            <div class="nav-links">
+                <a href="../index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="chat.html" class="active">AI Assistant</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container page-content">
+        <section class="page-heading">
+            <h1>AI Shopping Assistant</h1>
+            <p>Ask questions and get product recommendations.</p>
+        </section>
+
+        <section class="chat-container">
+            <div id="chat-messages">
+                <div class="message assistant-message">
+                    Hello! I'm ShopMate AI.
+                    How can I help you find the right product?
+                </div>
+            </div>
+
+            <form id="chat-form">
+                <input
+                    type="text"
+                    id="chat-input"
+                    placeholder="Ask about a product..."
+                    autocomplete="off"
+                >
+
+                <button type="submit" class="btn btn-primary">
+                    Send
+                </button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>
+                &copy; <span id="current-year"></span> ShopMate AI.
+                All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
