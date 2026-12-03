@@ -1,0 +1,134 @@
+[
+  {
+    "id": "ACC-001",
+    "name": "FlexiMouse M1",
+    "slug": "fleximouse-m1",
+    "brand": "FlexiTech",
+    "category": "Accessories",
+    "price": 349000,
+    "description": "Mouse wireless simulasi untuk produktivitas dan penggunaan komputer sehari-hari.",
+    "image_url": "/assets/images/accessories/ACC-001.webp",
+    "specifications": {
+      "type": "Wireless Mouse",
+      "connectivity": "Bluetooth and 2.4GHz",
+      "dpi": 2400,
+      "buttons": 6,
+      "weight_g": 85,
+      "battery_type": "Rechargeable",
+      "charging_port": "USB-C"
+    },
+    "suitable_for": [
+      "Office Productivity",
+      "Programming",
+      "Daily Computing"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  },
+  {
+    "id": "ACC-002",
+    "name": "KeyBoard K87",
+    "slug": "keyboard-k87",
+    "brand": "FlexiTech",
+    "category": "Accessories",
+    "price": 799000,
+    "description": "Keyboard mekanikal simulasi dengan layout ringkas untuk mengetik dan bekerja.",
+    "image_url": "/assets/images/accessories/ACC-002.webp",
+    "specifications": {
+      "type": "Mechanical Keyboard",
+      "layout": "87 keys / TKL",
+      "connectivity": "USB-C wired and Bluetooth",
+      "switch_type": "Linear",
+      "backlight": "RGB",
+      "keycap_material": "PBT",
+      "weight_g": 780
+    },
+    "suitable_for": [
+      "Programming",
+      "Typing",
+      "Gaming"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  },
+  {
+    "id": "ACC-003",
+    "name": "VoltCharge 65",
+    "slug": "voltcharge-65",
+    "brand": "VoltWorks",
+    "category": "Accessories",
+    "price": 429000,
+    "description": "Adaptor daya simulasi dengan output hingga 65 watt untuk perangkat yang kompatibel.",
+    "image_url": "/assets/images/accessories/ACC-003.webp",
+    "specifications": {
+      "type": "USB-C Charger",
+      "max_output_w": 65,
+      "ports": {
+        "usb_c": 2,
+        "usb_a": 1
+      },
+      "fast_charging": true,
+      "input_voltage": "100-240V",
+      "weight_g": 145
+    },
+    "suitable_for": [
+      "Travel",
+      "Laptop Charging",
+      "Smartphone Charging"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  },
+  {
+    "id": "ACC-004",
+    "name": "StoreGo SSD 1TB",
+    "slug": "storego-ssd-1tb",
+    "brand": "StoreGo",
+    "category": "Accessories",
+    "price": 1199000,
+    "description": "SSD eksternal simulasi untuk menyimpan dan memindahkan file berukuran besar.",
+    "image_url": "/assets/images/accessories/ACC-004.webp",
+    "specifications": {
+      "type": "External SSD",
+      "capacity_gb": 1000,
+      "interface": "USB 3.2 Gen 2",
+      "connector": "USB-C",
+      "read_speed_mbps": 1000,
+      "write_speed_mbps": 900,
+      "weight_g": 55
+    },
+    "suitable_for": [
+      "Backup",
+      "File Transfer",
+      "Content Creation"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  },
+  {
+    "id": "ACC-005",
+    "name": "ViewStand Flex",
+    "slug": "viewstand-flex",
+    "brand": "ErgoSpace",
+    "category": "Accessories",
+    "price": 259000,
+    "description": "Stand laptop simulasi dengan sudut kemiringan yang dapat disesuaikan untuk meja kerja.",
+    "image_url": "/assets/images/accessories/ACC-005.webp",
+    "specifications": {
+      "type": "Adjustable Laptop Stand",
+      "material": "Aluminum Alloy",
+      "compatible_screen_size_inch": "11-17",
+      "adjustable": true,
+      "foldable": true,
+      "weight_g": 620,
+      "color": "Silver"
+    },
+    "suitable_for": [
+      "Desk Setup",
+      "Office Productivity",
+      "Remote Work"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  }
+]

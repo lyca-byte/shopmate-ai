@@ -1,0 +1,137 @@
+[
+  {
+    "id": "HPH-001",
+    "name": "SonicWave Pro",
+    "slug": "sonicwave-pro",
+    "brand": "SonicWave",
+    "category": "Headphones",
+    "price": 1499000,
+    "description": "Headphones over-ear simulasi untuk mendengarkan musik dan kebutuhan meeting.",
+    "image_url": "/assets/images/headphones/HPH-001.webp",
+    "specifications": {
+      "type": "Over-ear",
+      "connectivity": "Bluetooth 5.3 and 3.5mm",
+      "noise_cancellation": true,
+      "battery_hours": 35,
+      "microphone": true,
+      "weight_g": 250,
+      "frequency_response_hz": "20-20000",
+      "charging_port": "USB-C"
+    },
+    "suitable_for": [
+      "Music",
+      "Online Meeting",
+      "Daily Use"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  },
+  {
+    "id": "HPH-002",
+    "name": "SonicWave Studio",
+    "slug": "sonicwave-studio",
+    "brand": "SonicWave",
+    "category": "Headphones",
+    "price": 2299000,
+    "description": "Headphones simulasi dengan karakter suara seimbang untuk editing audio ringan dan hiburan.",
+    "image_url": "/assets/images/headphones/HPH-002.webp",
+    "specifications": {
+      "type": "Over-ear",
+      "connectivity": "Bluetooth 5.3 and USB-C audio",
+      "noise_cancellation": false,
+      "battery_hours": 40,
+      "microphone": true,
+      "weight_g": 280,
+      "frequency_response_hz": "10-30000",
+      "charging_port": "USB-C"
+    },
+    "suitable_for": [
+      "Audio Monitoring",
+      "Music",
+      "Content Creation"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  },
+  {
+    "id": "HPH-003",
+    "name": "EchoBuds Air",
+    "slug": "echobuds-air",
+    "brand": "Echo Audio",
+    "category": "Headphones",
+    "price": 899000,
+    "description": "Earbuds simulasi yang ringkas untuk perjalanan, olahraga ringan, dan panggilan.",
+    "image_url": "/assets/images/headphones/HPH-003.webp",
+    "specifications": {
+      "type": "True Wireless In-ear",
+      "connectivity": "Bluetooth 5.2",
+      "noise_cancellation": true,
+      "battery_hours": 7,
+      "case_battery_hours": 24,
+      "microphone": true,
+      "water_resistance": "IPX4",
+      "charging_port": "USB-C"
+    },
+    "suitable_for": [
+      "Travel",
+      "Workout",
+      "Calls"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  },
+  {
+    "id": "HPH-004",
+    "name": "EchoBuds Lite",
+    "slug": "echobuds-lite",
+    "brand": "Echo Audio",
+    "category": "Headphones",
+    "price": 499000,
+    "description": "Earbuds simulasi untuk penggunaan harian dengan desain sederhana dan koneksi nirkabel.",
+    "image_url": "/assets/images/headphones/HPH-004.webp",
+    "specifications": {
+      "type": "True Wireless In-ear",
+      "connectivity": "Bluetooth 5.3",
+      "noise_cancellation": false,
+      "battery_hours": 6,
+      "case_battery_hours": 20,
+      "microphone": true,
+      "water_resistance": "IPX4",
+      "charging_port": "USB-C"
+    },
+    "suitable_for": [
+      "Daily Use",
+      "Podcast",
+      "Calls"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  },
+  {
+    "id": "HPH-005",
+    "name": "BassCore Gaming H7",
+    "slug": "basscore-gaming-h7",
+    "brand": "BassCore",
+    "category": "Headphones",
+    "price": 1199000,
+    "description": "Headset gaming simulasi dengan mikrofon untuk komunikasi selama bermain game.",
+    "image_url": "/assets/images/headphones/HPH-005.webp",
+    "specifications": {
+      "type": "Over-ear Gaming Headset",
+      "connectivity": "USB and 3.5mm",
+      "noise_cancellation": false,
+      "battery_hours": null,
+      "microphone": true,
+      "microphone_type": "Detachable boom mic",
+      "weight_g": 310,
+      "surround_audio": "Virtual 7.1"
+    },
+    "suitable_for": [
+      "Gaming",
+      "Online Meeting",
+      "Voice Chat"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  }
+]

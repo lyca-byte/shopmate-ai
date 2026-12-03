@@ -1,0 +1,313 @@
+[
+  {
+    "id": "PHN-001",
+    "name": "Nova X Pro",
+    "slug": "nova-x-pro",
+    "brand": "NovaTech",
+    "category": "Smartphone",
+    "price": 6999000,
+    "description": "Smartphone simulasi untuk produktivitas, fotografi, dan penggunaan sehari-hari.",
+    "image_url": "/assets/images/smartphones/PHN-001.webp",
+    "specifications": {
+      "processor": "NovaCore X8",
+      "ram_gb": 12,
+      "storage_gb": 256,
+      "display_size_inch": 6.7,
+      "display_type": "AMOLED",
+      "display_resolution": " FHD+",
+      "refresh_rate_hz": 120,
+      "battery_mah": 5000,
+      "charging_watt": 67,
+      "main_camera_mp": 50,
+      "front_camera_mp": 32,
+      "operating_system": "Android 15"
+    },
+    "suitable_for": [
+      "Daily Use",
+      "Photography",
+      "Multitasking"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  },
+  {
+    "id": "PHN-002",
+    "name": "Nova Lite 5G",
+    "slug": "nova-lite-5g",
+    "brand": "NovaTech",
+    "category": "Smartphone",
+    "price": 3299000,
+    "description": "Smartphone simulasi kelas menengah untuk komunikasi, media sosial, dan hiburan.",
+    "image_url": "/assets/images/smartphones/PHN-002.webp",
+    "specifications": {
+      "processor": "NovaCore M5",
+      "ram_gb": 8,
+      "storage_gb": 128,
+      "display_size_inch": 6.6,
+      "display_type": "AMOLED",
+      "display_resolution": "FHD+",
+      "refresh_rate_hz": 120,
+      "battery_mah": 5000,
+      "charging_watt": 45,
+      "main_camera_mp": 50,
+      "front_camera_mp": 16,
+      "operating_system": "Android 15"
+    },
+    "suitable_for": [
+      "Social Media",
+      "Daily Use",
+      "Streaming"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  },
+  {
+    "id": "PHN-003",
+    "name": "Pixelia One Ultra",
+    "slug": "pixelia-one-ultra",
+    "brand": "Pixelia",
+    "category": "Smartphone",
+    "price": 9999000,
+    "description": "Smartphone simulasi dengan fokus pada fotografi komputasional dan layar berkualitas tinggi.",
+    "image_url": "/assets/images/smartphones/PHN-003.webp",
+    "specifications": {
+      "processor": "Pixelia Tensor P4",
+      "ram_gb": 12,
+      "storage_gb": 512,
+      "display_size_inch": 6.8,
+      "display_type": "LTPO OLED",
+      "display_resolution": "QHD+",
+      "refresh_rate_hz": 120,
+      "battery_mah": 5100,
+      "charging_watt": 65,
+      "main_camera_mp": 50,
+      "front_camera_mp": 24,
+      "operating_system": "Android 15"
+    },
+    "suitable_for": [
+      "Photography",
+      "Video Recording",
+      "Productivity"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  },
+  {
+    "id": "PHN-004",
+    "name": "Pixelia One",
+    "slug": "pixelia-one",
+    "brand": "Pixelia",
+    "category": "Smartphone",
+    "price": 6499000,
+    "description": "Smartphone simulasi untuk pengguna yang membutuhkan kamera serbaguna dan pengalaman Android sederhana.",
+    "image_url": "/assets/images/smartphones/PHN-004.webp",
+    "specifications": {
+      "processor": "Pixelia Tensor P3",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "display_size_inch": 6.3,
+      "display_type": "OLED",
+      "display_resolution": "FHD+",
+      "refresh_rate_hz": 90,
+      "battery_mah": 4700,
+      "charging_watt": 30,
+      "main_camera_mp": 48,
+      "front_camera_mp": 13,
+      "operating_system": "Android 15"
+    },
+    "suitable_for": [
+      "Photography",
+      "Daily Use",
+      "Communication"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  },
+  {
+    "id": "PHN-005",
+    "name": "Titan Mobile G",
+    "slug": "titan-mobile-g",
+    "brand": "Titan Mobile",
+    "category": "Smartphone",
+    "price": 5799000,
+    "description": "Smartphone simulasi untuk gaming mobile dan multitasking dengan kapasitas baterai besar.",
+    "image_url": "/assets/images/smartphones/PHN-005.webp",
+    "specifications": {
+      "processor": "Titan G900",
+      "ram_gb": 12,
+      "storage_gb": 256,
+      "display_size_inch": 6.78,
+      "display_type": "AMOLED",
+      "display_resolution": "FHD+",
+      "refresh_rate_hz": 144,
+      "battery_mah": 6000,
+      "charging_watt": 80,
+      "main_camera_mp": 64,
+      "front_camera_mp": 16,
+      "operating_system": "Android 15"
+    },
+    "suitable_for": [
+      "Mobile Gaming",
+      "Multitasking",
+      "Streaming"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  },
+  {
+    "id": "PHN-006",
+    "name": "Titan Mobile C",
+    "slug": "titan-mobile-c",
+    "brand": "Titan Mobile",
+    "category": "Smartphone",
+    "price": 2799000,
+    "description": "Smartphone simulasi ekonomis untuk komunikasi, aplikasi sehari-hari, dan hiburan ringan.",
+    "image_url": "/assets/images/smartphones/PHN-006.webp",
+    "specifications": {
+      "processor": "Titan C600",
+      "ram_gb": 6,
+      "storage_gb": 128,
+      "display_size_inch": 6.5,
+      "display_type": "LCD",
+      "display_resolution": "HD+",
+      "refresh_rate_hz": 90,
+      "battery_mah": 5000,
+      "charging_watt": 25,
+      "main_camera_mp": 50,
+      "front_camera_mp": 8,
+      "operating_system": "Android 14"
+    },
+    "suitable_for": [
+      "Daily Use",
+      "Communication",
+      "Budget Friendly"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  },
+  {
+    "id": "PHN-007",
+    "name": "Luma Fold V",
+    "slug": "luma-fold-v",
+    "brand": "Luma Devices",
+    "category": "Smartphone",
+    "price": 17999000,
+    "description": "Smartphone lipat simulasi untuk produktivitas mobile dan multitasking pada layar besar.",
+    "image_url": "/assets/images/smartphones/PHN-007.webp",
+    "specifications": {
+      "processor": "Luma Fusion 8",
+      "ram_gb": 12,
+      "storage_gb": 512,
+      "display_size_inch": 7.6,
+      "cover_display_size_inch": 6.3,
+      "display_type": "Foldable AMOLED",
+      "display_resolution": "QXGA+",
+      "refresh_rate_hz": 120,
+      "battery_mah": 4800,
+      "charging_watt": 50,
+      "main_camera_mp": 50,
+      "front_camera_mp": 16,
+      "operating_system": "Android 15"
+    },
+    "suitable_for": [
+      "Multitasking",
+      "Business",
+      "Productivity"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  },
+  {
+    "id": "PHN-008",
+    "name": "Luma Mini 5G",
+    "slug": "luma-mini-5g",
+    "brand": "Luma Devices",
+    "category": "Smartphone",
+    "price": 4999000,
+    "description": "Smartphone simulasi berukuran relatif ringkas untuk penggunaan harian dan mobilitas.",
+    "image_url": "/assets/images/smartphones/PHN-008.webp",
+    "specifications": {
+      "processor": "Luma Fusion 5",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "display_size_inch": 6.1,
+      "display_type": "OLED",
+      "display_resolution": "FHD+",
+      "refresh_rate_hz": 120,
+      "battery_mah": 4300,
+      "charging_watt": 45,
+      "main_camera_mp": 50,
+      "front_camera_mp": 16,
+      "operating_system": "Android 15"
+    },
+    "suitable_for": [
+      "Travel",
+      "Daily Use",
+      "Photography"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  },
+  {
+    "id": "PHN-009",
+    "name": "Vanta Max",
+    "slug": "vanta-max",
+    "brand": "Vanta Mobile",
+    "category": "Smartphone",
+    "price": 8499000,
+    "description": "Smartphone simulasi dengan kapasitas penyimpanan besar untuk foto, video, dan aplikasi.",
+    "image_url": "/assets/images/smartphones/PHN-009.webp",
+    "specifications": {
+      "processor": "Vanta V9",
+      "ram_gb": 12,
+      "storage_gb": 512,
+      "display_size_inch": 6.7,
+      "display_type": "AMOLED",
+      "display_resolution": "FHD+",
+      "refresh_rate_hz": 120,
+      "battery_mah": 5500,
+      "charging_watt": 65,
+      "main_camera_mp": 108,
+      "front_camera_mp": 32,
+      "operating_system": "Android 15"
+    },
+    "suitable_for": [
+      "Photography",
+      "Video Recording",
+      "Storage Intensive Use"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  },
+  {
+    "id": "PHN-010",
+    "name": "Vanta Basic",
+    "slug": "vanta-basic",
+    "brand": "Vanta Mobile",
+    "category": "Smartphone",
+    "price": 1999000,
+    "description": "Smartphone simulasi entry-level untuk kebutuhan komunikasi dan aplikasi dasar.",
+    "image_url": "/assets/images/smartphones/PHN-010.webp",
+    "specifications": {
+      "processor": "Vanta V3",
+      "ram_gb": 4,
+      "storage_gb": 64,
+      "display_size_inch": 6.5,
+      "display_type": "LCD",
+      "display_resolution": "HD+",
+      "refresh_rate_hz": 60,
+      "battery_mah": 5000,
+      "charging_watt": 18,
+      "main_camera_mp": 13,
+      "front_camera_mp": 5,
+      "operating_system": "Android 14"
+    },
+    "suitable_for": [
+      "Communication",
+      "Basic Apps",
+      "Budget Friendly"
+    ],
+    "source_note": "Fictional product. All specifications, brand names, and prices are simulated for the ShopMate AI prototype.",
+    "data_type": "simulated"
+  }
+]
