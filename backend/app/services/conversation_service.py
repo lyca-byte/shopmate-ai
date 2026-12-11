@@ -2,7 +2,7 @@ from typing import Any, Dict, List, Optional
 from uuid import UUID
 from app.core.supabase import get_supabase_client
 from app.repositories.conversation_repository import ConversationRepository
-from app.schemas.conversation import MessageCreate
+from app.schemas.conversations import MessageCreate
 
 class ConversationService:
     def __init__(
