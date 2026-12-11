@@ -10,7 +10,6 @@ ENV_FILE = BACKEND_DIR / ".env"
 
 load_dotenv(dotenv_path=ENV_FILE, override=True)
 
-
 def get_supabase_client() -> Client:
     supabase_url = os.getenv("SUPABASE_URL")
     supabase_key = os.getenv("SUPABASE_KEY")
