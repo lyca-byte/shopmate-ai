@@ -1,7 +1,10 @@
 
+import { initializeChatWidget } from "./chatbot/chat.js";
+
 document.addEventListener("DOMContentLoaded", () => {
     initializeFooter();
     initializeNavigation();
+    initializeChatWidget();
 });
 
 function initializeFooter() {

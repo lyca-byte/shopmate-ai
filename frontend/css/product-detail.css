@@ -1,8 +1,87 @@
-
+/* PRODUCT DETAIL */
 #product-detail {
-    min-height: 250px;
-    padding: 24px;
-    background-color: #ffffff;
-    border: 1px solid #e2e8f0;
+    min-height: 280px;
+    padding: 28px;
+
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+
+    box-shadow: 0 4px 16px rgba(29, 40, 76, 0.04);
+}
+
+/* Product Detail Heading */
+#product-detail h2,
+#product-detail h3 {
+    color: var(--color-primary);
+    margin-bottom: 12px;
+}
+
+/* Product Description */
+#product-detail p {
+    color: var(--color-text-muted);
+    line-height: 1.7;
+}
+
+/* Product Price */
+#product-detail .product-price {
+    color: var(--color-brand);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+/* Product Specifications */
+.product-specifications {
+    margin-top: 24px;
+    border: 1px solid var(--color-border);
     border-radius: 12px;
+    overflow: hidden;
+}
+
+.product-specifications .specification-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 16px;
+
+    border-bottom: 1px solid var(--color-border);
+}
+
+.product-specifications .specification-row:last-child {
+    border-bottom: none;
+}
+
+.product-specifications .specification-label {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+
+.product-specifications .specification-value {
+    color: var(--color-text-muted);
+    text-align: right;
+}
+
+/* Ask AI Button - For Future Implementation */
+.btn-ask-ai {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 20px;
+
+    background-color: var(--color-brand);
+    color: var(--color-surface);
+
+    border: none;
+    border-radius: 8px;
+
+    font-weight: 600;
+    cursor: pointer;
+
+    transition:
+        background-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.btn-ask-ai:hover {
+    background-color: var(--color-brand-hover);
+    transform: translateY(-2px);
 }

@@ -1,8 +1,30 @@
+/* COLOR PALETTE */
+:root {
+    /* Brand Colors */
+    --color-primary: #1D284C;
+    --color-primary-light: #D8DEEE;
 
-/* =========================
-   Global Reset
-========================= */
+    --color-brand: #C82848;
+    --color-brand-hover: #E04A6A;
 
+    /* Accent Colors */
+    --color-teal: #2BB5B8;
+    --color-cyan: #28B8B2;
+    --color-sakura: #F38BA8;
+
+    /* Background & Surface */
+    --color-background: #ECEEF5;
+    --color-surface: #FFFFFF;
+
+    /* Text */
+    --color-text: #1D284C;
+    --color-text-muted: #64748B;
+
+    /* Border */
+    --color-border: #D8DEEE;
+}
+
+/* GLOBAL RESET */
 * {
     margin: 0;
     padding: 0;
@@ -11,8 +33,8 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #f8fafc;
-    color: #1e293b;
+    background-color: var(--color-background);
+    color: var(--color-text);
     line-height: 1.6;
 }
 
@@ -26,10 +48,7 @@ input {
     font: inherit;
 }
 
-/* =========================
-   Layout
-========================= */
-
+/* GLOBAL LAYOUT */
 .container {
     width: min(1100px, 90%);
     margin: 0 auto;
@@ -50,13 +69,10 @@ input {
     margin-bottom: 8px;
 }
 
-/* =========================
-   Navigation
-========================= */
-
+/* NAVIGATION */
 .site-header {
-    background-color: #ffffff;
-    border-bottom: 1px solid #e2e8f0;
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
 }
 
 .navbar {
@@ -70,7 +86,7 @@ input {
 .logo {
     font-size: 1.4rem;
     font-weight: 700;
-    color: #0f766e;
+    color: var(--color-primary);
 }
 
 .nav-links {
@@ -80,19 +96,16 @@ input {
 }
 
 .nav-links a {
-    color: #475569;
+    color: var(--color-text-muted);
     transition: color 0.2s;
 }
 
 .nav-links a:hover,
 .nav-links a.active {
-    color: #0f766e;
+    color: var(--color-brand);
 }
 
-/* =========================
-   Hero Section
-========================= */
-
+/* HERO SECTION */
 .hero {
     min-height: 70vh;
     display: flex;
@@ -106,7 +119,7 @@ input {
 }
 
 .eyebrow {
-    color: #0f766e;
+    color: var(--color-teal);
     font-size: 0.85rem;
     font-weight: 700;
     letter-spacing: 1.5px;
@@ -117,10 +130,11 @@ input {
     font-size: clamp(2.5rem, 6vw, 4rem);
     line-height: 1.15;
     margin-bottom: 20px;
+    color: var(--color-primary);
 }
 
 .hero-content > p:not(.eyebrow) {
-    color: #64748b;
+    color: var(--color-text-muted);
     font-size: 1.1rem;
     max-width: 550px;
 }
@@ -132,46 +146,55 @@ input {
     margin-top: 28px;
 }
 
-/* =========================
-   Buttons
-========================= */
-
+/* BUTTONS */
 .btn {
     display: inline-block;
     border: none;
     border-radius: 8px;
     padding: 12px 20px;
     cursor: pointer;
-    transition: background-color 0.2s;
+    transition:
+        background-color 0.2s,
+        color 0.2s,
+        transform 0.2s;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
 }
 
 .btn-primary {
-    background-color: #0f766e;
-    color: #ffffff;
+    background-color: var(--color-brand);
+    color: var(--color-surface);
 }
 
 .btn-primary:hover {
-    background-color: #115e59;
+    background-color: var(--color-brand-hover);
 }
 
 .btn-secondary {
-    background-color: #e2e8f0;
-    color: #1e293b;
+    background-color: var(--color-primary-light);
+    color: var(--color-primary);
 }
 
 .btn-secondary:hover {
-    background-color: #cbd5e1;
+    background-color: var(--color-border);
 }
 
-/* =========================
-   Footer
-========================= */
-
+/* FOOTER */
 .site-footer {
-    background-color: #ffffff;
-    border-top: 1px solid #e2e8f0;
+    background-color: var(--color-surface);
+    border-top: 1px solid var(--color-border);
     padding: 24px 0;
     text-align: center;
-    color: #64748b;
+    color: var(--color-text-muted);
     font-size: 0.9rem;
+}
+ 
+/* ACCESSIBILITY */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid var(--color-teal);
+    outline-offset: 3px;
 }

@@ -1,64 +1,211 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="ShopMate AI - AI-powered shopping assistant">
+
+    <meta
+        name="description"
+        content="ShopMate AI - Discover products, compare specifications, and get personalized AI shopping recommendations."
+    >
+
     <title>ShopMate AI | Smart Shopping Assistant</title>
 
+    <!-- Stylesheets -->
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/chatbot.css">
+    <link rel="stylesheet" href="css/homepage.css">
 
+    <!-- JavaScript -->
     <script type="module" src="js/main.js"></script>
 </head>
-<body>
 
+<body>
+    <!-- NAVIGATION -->
     <header class="site-header">
         <nav class="navbar container">
-            <a href="index.html" class="logo">ShopMate AI</a>
+
+            <a href="index.html" class="logo">
+                ShopMate AI
+            </a>
 
             <div class="nav-links">
                 <a href="index.html" class="active">Home</a>
                 <a href="pages/products.html">Products</a>
-                <a href="pages/chat.html">AI Assistant</a>
             </div>
+
         </nav>
     </header>
 
     <main>
+        <!-- HERO SECTION -->
         <section class="hero container">
             <div class="hero-content">
                 <p class="eyebrow">SMARTER WAY TO SHOP</p>
-
                 <h1>Find the Right Product with AI</h1>
-
-                <p>
+                <p class="hero-description">
                     Discover products, compare specifications,
                     and get recommendations based on your needs.
                 </p>
-
                 <div class="hero-actions">
-                    <a href="pages/products.html" class="btn btn-primary">
+                    <a
+                        href="pages/products.html"
+                        class="btn btn-primary"
+                    >
                         Explore Products
                     </a>
-
-                    <a href="pages/chat.html" class="btn btn-secondary">
+                    <button
+                        type="button"
+                        class="btn btn-secondary"
+                        data-open-chat
+                    >
                         Ask AI Assistant
+                    </button>
+                </div>
+            </div>
+        </section>
+             
+        <!-- PRODUCT SEARCH -->
+        <section class="home-search container">
+            <div class="section-heading">
+                <p class="eyebrow">PRODUCT DISCOVERY</p>
+                <h2>What are you looking for?</h2>
+                <p>
+                    Search for products that match your preferences.
+                </p>
+            </div>
+            <form id="homepage-search-form" class="search-form">
+                <input
+                    type="search"
+                    id="homepage-search-input"
+                    name="q"
+                    placeholder="Search laptops, smartphones, headphones..."
+                    aria-label="Search products"
+                >
+
+                <button
+                    type="submit"
+                    class="btn btn-primary"
+                >
+                    Search
+                </button>
+            </form>
+        </section>
+
+        <!-- FEATURED PRODUCTS -->
+        <section class="featured-section container">
+            <div class="section-heading section-heading-row">
+                <div>
+                    <p class="eyebrow">OUR COLLECTION</p>
+                    <h2>Featured Products</h2>
+                    <p>
+                        Explore products available in ShopMate AI.
+                    </p>
+                </div>
+                <a
+                    href="pages/products.html"
+                    class="text-link"
+                >
+                    View All Products
+                </a>
+            </div>
+            <div id="featured-products" class="featured-products-grid">
+                <p class="loading-message">
+                    Featured products will be displayed here.
+                </p>
+            </div>
+        </section>
+
+        <!-- PRODUCT CATEGORIES -->
+        <section class="category-section">
+            <div class="container">
+                <div class="section-heading">
+                    <p class="eyebrow">EXPLORE BY CATEGORY</p>
+                    <h2>Find Products by Category</h2>
+                    <p>
+                        Browse our collection based on your interests.
+                    </p>
+                </div>
+                <div class="category-grid">
+                    <a
+                        href="pages/products.html?category=laptop"
+                        class="category-card category-laptop"
+                    >
+                        <h3>Laptops</h3>
+                        <p>
+                            Explore laptops for work, study, and gaming.
+                        </p>
+                    </a>
+
+
+                    <a
+                        href="pages/products.html?category=smartphone"
+                        class="category-card category-smartphone"
+                    >
+                        <h3>Smartphones</h3>
+                        <p>
+                            Discover smartphones for everyday needs.
+                        </p>
+                    </a>
+
+                    <a
+                        href="pages/products.html?category=headphones"
+                        class="category-card category-headphones"
+                    >
+                        <h3>Headphones</h3>
+                        <p>
+                            Find headphones for music and productivity.
+                        </p>
+                    </a>
+
+
+                    <a
+                        href="pages/products.html?category=accessories"
+                        class="category-card category-accessories"
+                    >
+                        <h3>Accessories</h3>
+                        <p>
+                            Complete your setup with useful accessories.
+                        </p>
                     </a>
                 </div>
             </div>
         </section>
+
+        <!-- AI ASSISTANT CTA -->
+        <section class="ai-cta-section container">
+            <div class="ai-cta-content">
+                <p class="eyebrow">
+                    YOUR SMART SHOPPING COMPANION
+                </p>
+                <h2>
+                    Not Sure Which Product to Choose?
+                </h2>
+                <p>
+                    Tell ShopMate AI what you need, your preferred
+                    specifications, and your budget. Let AI help you
+                    discover suitable products.
+                </p>
+                <button
+                    type="button"
+                    class="btn btn-primary"
+                    data-open-chat
+                >
+                    Chat with ShopMate AI
+                </button>
+            </div>
+        </section>
     </main>
 
+    <!-- FOOTER -->
     <footer class="site-footer">
         <div class="container">
             <p>
-                &copy; <span id="current-year"></span> ShopMate AI.
-                All rights reserved.
+                &copy; <span id="current-year"></span>
+                ShopMate AI. All rights reserved.
             </p>
         </div>
     </footer>
-
 </body>
 </html>
