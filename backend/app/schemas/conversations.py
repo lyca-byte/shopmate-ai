@@ -60,3 +60,10 @@ class ChatRequest(BaseModel):
             raise ValueError("Chat message cannot be empty.")
 
         return value
+
+
+class ChatResponse(BaseModel):
+    conversation_id: UUID
+    answer: str
+    tool_calls: List[Dict[str, Any]] = Field(default_factory=list)
+    total_tool_calls: int
