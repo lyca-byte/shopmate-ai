@@ -1,10 +1,11 @@
-
 import { initializeChatWidget } from "./chatbot/chat.js";
+import { initializeFeaturedProducts } from "./products/product-list.js";
 
 document.addEventListener("DOMContentLoaded", () => {
     initializeFooter();
     initializeNavigation();
     initializeChatWidget();
+    initializeFeaturedProducts();
 });
 
 function initializeFooter() {
