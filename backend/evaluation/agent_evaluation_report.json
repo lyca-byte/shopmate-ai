@@ -1,0 +1,296 @@
+{
+    "evaluation_summary": {
+        "total_scenarios": 5,
+        "product_catalog_size": 40,
+        "tool_selection_accuracy": 1,
+        "tool_execution_success_rate": 1,
+        "tool_argument_accuracy": 1,
+        "groundedness_pass_rate": 1,
+        "average_tool_calls": 1,
+        "average_latency_ms": 11041.154900000402
+    },
+    "scenario_results": [
+        {
+            "scenario_id": "AG-001",
+            "attempt_count": 1,
+            "query": "Cari produk AeroBook dengan harga maksimal Rp15 juta.",
+            "expected_tool": "search_products",
+            "called_tools": [
+                "search_products"
+            ],
+            "tool_selected_correctly": true,
+            "tool_execution_success": true,
+            "tool_arguments_valid": true,
+            "tool_calls": [
+                {
+                    "tool_name": "search_products",
+                    "arguments": {
+                        "max_price": 15000000,
+                        "query": "AeroBook"
+                    },
+                    "success": true
+                }
+            ],
+            "total_tool_calls": 1,
+            "answer": "Berikut adalah produk AeroBook yang sesuai dengan kriteria harga maksimal Rp15.000.000:\n\n1. **AeroBook Pro 15**\n   * **Harga:** Rp12.999.000\n   * **Spesifikasi Singkat:**\n     * Prosesor: AMD Ryzen 7 7840HS\n     * RAM: 16GB DDR5\n     * Penyimpanan: 512GB NVMe SSD\n     * GPU: NVIDIA GeForce RTX 4050 6GB\n     * Layar: 15.6\" IPS (1920x1080, 144Hz)\n     * OS: Windows 11\n   * **Cocok untuk:** Pemrograman, Content Creation, Data Science, dan Beginner Machine Learning.\n\n2. **AeroBook Slim 14**\n   * **Harga:** Rp8.999.000\n   * **Spesifikasi Singkat:**\n     * Prosesor: AMD Ryzen 5 7530U\n     * RAM: 16GB DDR4\n     * Penyimpanan: 512GB NVMe SSD\n     * GPU: Integrated Radeon Graphics\n     * Layar: 14\" IPS (1920x1200, 60Hz)\n     * OS: Windows 11\n   * **Cocok untuk:** Kuliah, Produktivitas Kantor (Office), Pemrograman dasar, dan Komputasi sehari-hari.\n\nSilakan beri tahu jika Anda ingin membandingkan kedua laptop ini atau memerlukan rekomendasi lain!",
+            "groundedness": {
+                "checks": {
+                    "answer_non_empty": true,
+                    "product_ids_valid": true,
+                    "price_claims_valid": true,
+                    "budget_compliant": true
+                },
+                "invalid_product_ids": [],
+                "price_claims": [
+                    {
+                        "claimed_price": 12999000,
+                        "matches_product_data": true
+                    },
+                    {
+                        "claimed_price": 8999000,
+                        "matches_product_data": true
+                    }
+                ],
+                "budget_violations": [],
+                "referenced_product_ids": [
+                    "LAP-001",
+                    "LAP-002"
+                ],
+                "groundedness_passed": true
+            },
+            "latency_ms": 14529.6,
+            "execution_error": null
+        },
+        {
+            "scenario_id": "AG-002",
+            "attempt_count": 1,
+            "query": "Laptop apa yang cocok untuk machine learning dan pengembangan AI?",
+            "expected_tool": "semantic_product_search",
+            "called_tools": [
+                "semantic_product_search"
+            ],
+            "tool_selected_correctly": true,
+            "tool_execution_success": true,
+            "tool_arguments_valid": true,
+            "tool_calls": [
+                {
+                    "tool_name": "semantic_product_search",
+                    "arguments": {
+                        "match_count": 5,
+                        "filter_category": "Laptop",
+                        "query": "machine learning and AI development"
+                    },
+                    "success": true
+                }
+            ],
+            "total_tool_calls": 1,
+            "answer": "Untuk kebutuhan **machine learning dan pengembangan AI**, Anda memerlukan laptop dengan spesifikasi yang tangguh—khususnya pada bagian GPU (kartu grafis) untuk pelatihan model, prosesor yang bertenaga, serta RAM yang besar. \n\nBerikut adalah beberapa pilihan laptop yang cocok untuk machine learning dan pengembangan AI dari katalog kami:\n\n---\n\n### 1. **QuantumBook AI 16**\n* **Harga:** Rp 21,999,000\n* **Cocok Untuk:** Machine Learning, AI Development, Video Editing, 3D Rendering\n* **Spesifikasi Utama:**\n  * **Processor:** Intel Core i9-13900H\n  * **GPU:** NVIDIA GeForce RTX 4070 8GB\n  * **RAM:** 32GB DDR5\n  * **Storage:** 1000GB (1TB) NVMe SSD\n  * **Layar:** 16.0\" IPS (2560x1600), 240Hz\n* **Kenapa cocok?** Ini adalah pilihan terbaik untuk pengembangan AI tingkat lanjut dan komputasi intensif. Dilengkapi dengan prosesor Intel Core i9 yang sangat bertenaga, GPU NVIDIA RTX 4070 (8GB) yang ideal untuk akselerasi *deep learning*, serta RAM besar 32GB untuk menangani dataset dan model yang kompleks.\n\n---\n\n### 2. **MechaBook X15**\n* **Harga:** Rp 18,999,000\n* **Cocok Untuk:** Gaming, 3D Modeling, Programming, Engineering Software\n* **Spesifikasi Utama:**\n  * **Processor:** Intel Core i7-13700HX\n  * **GPU:** NVIDIA GeForce RTX 4060 8GB\n  * **RAM:** 32GB DDR5\n  * **Storage:** 1000GB (1TB) NVMe SSD\n  * **Layar:** 15.6\" IPS (2560x1440), 165Hz\n* **Kenapa cocok?** Alternatif yang sedikit lebih terjangkau namun tetap bertenaga tinggi. Memiliki RAM 32GB yang lega untuk multitasking serta prosesor Intel Core i7 seri HX dan GPU RTX 4060 (8GB) yang andal untuk menjalankan berbagai tugas pemrograman dan simulasi 3D.\n\n---\n\n### 3. **AeroBook Pro 15**\n* **Harga:** Rp 12,999,000\n* **Cocok Untuk:** Programming, Data Science, Beginner Machine Learning, Content Creation\n* **Spesifikasi Utama:**\n  * **Processor:** AMD Ryzen 7 7840HS\n  * **GPU:** NVIDIA GeForce RTX 4050 6GB\n  * **RAM:** 16GB DDR5\n  * **Storage:** 512GB NVMe SSD\n  * **Layar:** 15.6\" IPS (1920x1080), 144Hz\n* **Kenapa cocok?** Pilihan yang sangat baik jika Anda baru mulai belajar *machine learning* atau *data science* dengan anggaran yang lebih terbatas. Didukung prosesor AMD Ryzen 7 dan kartu grafis RTX 4050 (6GB) yang sudah mumpuni untuk eksperimen model AI skala pemula.\n\n---\n\n**Rekomendasi Singkat:**\n* Jika Anda membutuhkan performa maksimal untuk pengembangan model AI profesional dan kompleks, **QuantumBook AI 16** adalah pilihan utamanya.\n* Untuk pilihan seimbang antara performa tinggi dan harga yang lebih bersahabat, **MechaBook X15** sangat layak dipertimbangkan.\n* Jika Anda mencari opsi untuk pemula dengan budget lebih hemat, **AeroBook Pro 15** sudah cukup memadai.",
+            "groundedness": {
+                "checks": {
+                    "answer_non_empty": true,
+                    "product_ids_valid": true,
+                    "price_claims_valid": true,
+                    "budget_compliant": true
+                },
+                "invalid_product_ids": [],
+                "price_claims": [
+                    {
+                        "claimed_price": 21999000,
+                        "matches_product_data": true
+                    },
+                    {
+                        "claimed_price": 18999000,
+                        "matches_product_data": true
+                    },
+                    {
+                        "claimed_price": 12999000,
+                        "matches_product_data": true
+                    }
+                ],
+                "budget_violations": [],
+                "referenced_product_ids": [
+                    "LAP-001",
+                    "LAP-009",
+                    "LAP-013"
+                ],
+                "groundedness_passed": true
+            },
+            "latency_ms": 13723.79,
+            "execution_error": null
+        },
+        {
+            "scenario_id": "AG-003",
+            "attempt_count": 1,
+            "query": "Jelaskan spesifikasi dan keunggulan produk LAP-001.",
+            "expected_tool": "get_product_details",
+            "called_tools": [
+                "get_product_details"
+            ],
+            "tool_selected_correctly": true,
+            "tool_execution_success": true,
+            "tool_arguments_valid": true,
+            "tool_calls": [
+                {
+                    "tool_name": "get_product_details",
+                    "arguments": {
+                        "product_id": "LAP-001"
+                    },
+                    "success": true
+                }
+            ],
+            "total_tool_calls": 1,
+            "answer": "Berikut adalah spesifikasi dan keunggulan dari produk **AeroBook Pro 15** (`LAP-001`):\n\n### **Spesifikasi Produk**\n* **Merek & Model:** AeroTech AeroBook Pro 15\n* **Harga:** Rp 12.999.000\n* **Processor:** AMD Ryzen 7 7840HS\n* **GPU (Grafis):** NVIDIA GeForce RTX 4050 6GB\n* **RAM:** 16GB DDR5\n* **Penyimpanan:** 512GB NVMe SSD\n* **Layar:** 15.6 inci, IPS, Resolusi 1920x1080 (FHD), Refresh Rate 144Hz\n* **Sistem Operasi:** Windows 11\n* **Berat:** 2.1 kg\n\n---\n\n### **Keunggulan & Penggunaan**\nLaptop ini dirancang sebagai perangkat serbaguna untuk berbagai kebutuhan komputasi berat, meliputi:\n* **Performa Tinggi:** Didukung prosesor AMD Ryzen 7 dan RAM DDR5 16GB yang handal untuk multitasking serta pemrosesan data.\n* **Grafis Mumpuni:** Dilengkapi kartu grafis NVIDIA GeForce RTX 4050 6GB untuk mendukung pembuatan konten dan pengolahan grafis.\n* **Kenyamanan Layar:** Memiliki ukuran layar 15.6 inci dengan *refresh rate* 144Hz yang memberikan pergerakan visual lebih mulus.\n* **Sangat Cocok Untuk:**\n  * *Programming*\n  * *Data Science*\n  * *Beginner Machine Learning*\n  * *Content Creation*",
+            "groundedness": {
+                "checks": {
+                    "answer_non_empty": true,
+                    "product_ids_valid": true,
+                    "price_claims_valid": true,
+                    "budget_compliant": true
+                },
+                "invalid_product_ids": [],
+                "price_claims": [
+                    {
+                        "claimed_price": 12999000,
+                        "matches_product_data": true
+                    }
+                ],
+                "budget_violations": [],
+                "referenced_product_ids": [
+                    "LAP-001"
+                ],
+                "groundedness_passed": true
+            },
+            "latency_ms": 7278.72,
+            "execution_error": null
+        },
+        {
+            "scenario_id": "AG-004",
+            "attempt_count": 1,
+            "query": "Bandingkan LAP-001 dan LAP-002 dari sisi spesifikasi dan performa.",
+            "expected_tool": "compare_products",
+            "called_tools": [
+                "compare_products"
+            ],
+            "tool_selected_correctly": true,
+            "tool_execution_success": true,
+            "tool_arguments_valid": true,
+            "tool_calls": [
+                {
+                    "tool_name": "compare_products",
+                    "arguments": {
+                        "product_ids": [
+                            "LAP-001",
+                            "LAP-002"
+                        ]
+                    },
+                    "success": true
+                }
+            ],
+            "total_tool_calls": 1,
+            "answer": "Berikut adalah perbandingan antara **AeroBook Pro 15 (LAP-001)** dan **AeroBook Slim 14 (LAP-002)** berdasarkan spesifikasi dan performanya:\n\n### 1. Perbandingan Spesifikasi\n* **Harga:**\n  * **AeroBook Pro 15 (LAP-001):** Rp 12.999.000\n  * **AeroBook Slim 14 (LAP-002):** Rp 8.999.000\n* **Prosesor:**\n  * **LAP-001:** AMD Ryzen 7 7840HS\n  * **LAP-002:** AMD Ryzen 5 7530U\n* **GPU (Grafis):**\n  * **LAP-001:** NVIDIA GeForce RTX 4050 6GB (Dedicated)\n  * **LAP-002:** Integrated Radeon Graphics\n* **RAM & Tipe RAM:**\n  * **LAP-001:** 16GB DDR5\n  * **LAP-002:** 16GB DDR4\n* **Penyimpanan (Storage):**\n  * Keduanya sama-sama menggunakan 512GB NVMe SSD.\n* **Layar:**\n  * **LAP-001:** 15.6 inci, IPS, resolusi 1920x1080, refresh rate 144 Hz\n  * **LAP-002:** 14 inci, IPS, resolusi 1920x1200, refresh rate 60 Hz\n* **Berat:**\n  * **LAP-001:** 2.1 kg\n  * **LAP-002:** 1.45 kg (lebih ringan dan portabel)\n* **Sistem Operasi:**\n  * Keduanya menggunakan Windows 11.\n\n---\n\n### 2. Perbandingan Performa & Peruntukan\n* **AeroBook Pro 15 (LAP-001):** \n  Memiliki performa yang jauh lebih tinggi berkat prosesor seri HS yang bertenaga, kartu grafis diskrit **NVIDIA RTX 4050**, RAM DDR5 yang lebih cepat, serta layar dengan refresh rate 144 Hz. Laptop ini dirancang untuk kebutuhan yang lebih berat seperti **pemrograman tingkat lanjut, *content creation*, *data science*, dan *machine learning* pemula**.\n* **AeroBook Slim 14 (LAP-002):** \n  Menggunakan prosesor seri U yang lebih hemat daya, grafis terintegrasi, dan RAM DDR4. Laptop ini sangat ideal untuk produktivitas harian, seperti **keperluan kuliah, *office productivity*, pemrograman dasar, dan komputasi harian**. Bodinya juga jauh lebih ringan (1.45 kg) sehingga lebih mudah dibawa bepergian.\n\n**Kesimpulan:**\nJika Anda memerlukan performa grafis tinggi untuk *content creation* atau *machine learning*, **AeroBook Pro 15** adalah pilihan yang tepat. Namun, jika prioritas Anda adalah mobilitas tinggi (ringan), efisiensi, dan untuk kebutuhan kantor/kuliah dengan harga yang lebih terjangkau, **AeroBook Slim 14** lebih diunggulkan.",
+            "groundedness": {
+                "checks": {
+                    "answer_non_empty": true,
+                    "product_ids_valid": true,
+                    "price_claims_valid": true,
+                    "budget_compliant": true
+                },
+                "invalid_product_ids": [],
+                "price_claims": [
+                    {
+                        "claimed_price": 12999000,
+                        "matches_product_data": true
+                    },
+                    {
+                        "claimed_price": 8999000,
+                        "matches_product_data": true
+                    }
+                ],
+                "budget_violations": [],
+                "referenced_product_ids": [
+                    "LAP-001",
+                    "LAP-002"
+                ],
+                "groundedness_passed": true
+            },
+            "latency_ms": 6957.9,
+            "execution_error": null
+        },
+        {
+            "scenario_id": "AG-005",
+            "attempt_count": 2,
+            "query": "Rekomendasikan laptop untuk programming dan software development dengan anggaran maksimal Rp20 juta.",
+            "expected_tool": "recommend_products",
+            "called_tools": [
+                "recommend_products"
+            ],
+            "tool_selected_correctly": true,
+            "tool_execution_success": true,
+            "tool_arguments_valid": true,
+            "tool_calls": [
+                {
+                    "tool_name": "recommend_products",
+                    "arguments": {
+                        "category": "Laptop",
+                        "budget": 20000000,
+                        "requirements": "programming dan software development"
+                    },
+                    "success": true
+                }
+            ],
+            "total_tool_calls": 1,
+            "answer": "Berikut adalah beberapa rekomendasi laptop untuk keperluan *programming* dan *software development* dengan anggaran maksimal Rp20.000.000 yang sesuai dengan katalog kami:\n\n1. **QuantumBook Dev 14** – **Rp 14,999,000**\n   * **Kelebihan:** Sangat cocok untuk *software development*, *multitasking*, dan penggunaan *virtual machine* karena sudah dibekali RAM besar **32GB LPDDR5X** dan prosesor **Intel Core Ultra 7 155H**. Laptop ini juga ringan (1.38 kg) dengan layar OLED beresolusi tinggi (2880x1800) dan penyimpanan 1TB NVMe SSD.\n\n2. **VertexBook Studio 16** – **Rp 19,999,000**\n   * **Kelebihan:** Mendekati batas maksimal anggaran Anda, laptop ini menawarkan spesifikasi kelas atas dengan prosesor **AMD Ryzen 9 7940HS**, RAM **32GB DDR5**, kartu grafis NVIDIA GeForce RTX 4060 8GB, serta penyimpanan 1TB NVMe SSD. Sangat ideal untuk *programming*, komputasi berat, hingga *content creation*.\n\n3. **AeroBook Pro 15** – **Rp 12,999,000**\n   * **Kelebihan:** Pilihan yang lebih ramah di kantong dengan prosesor **AMD Ryzen 7 7840HS**, RAM **16GB DDR5**, dan GPU NVIDIA GeForce RTX 4050 6GB. Cocok untuk *programming*, *data science*, dan eksperimen *machine learning* pemula.\n\n4. **PixelForge G15** – **Rp 15,999,000**\n   * **Kelebihan:** Ditenagai prosesor **AMD Ryzen 7 7735HS**, RAM **16GB DDR5**, dan GPU NVIDIA GeForce RTX 4060 8GB dengan layar 165Hz. Selain untuk *programming*, laptop ini juga andal untuk kebutuhan grafis dan *gaming*.\n\n5. **AeroBook Slim 14** – **Rp 8,999,000**\n   * **Kelebihan:** Pilihan ekonomis jika Anda mencari laptop ringan (1.45 kg) untuk *programming* dasar, perkuliahan, atau produktivitas harian dengan prosesor **AMD Ryzen 5 7530U** dan RAM 16GB.\n\nSilakan pilih yang paling sesuai dengan kebutuhan spesifik pengembangan perangkat lunak serta preferensi ukuran dan mobilitas Anda!",
+            "groundedness": {
+                "checks": {
+                    "answer_non_empty": true,
+                    "product_ids_valid": true,
+                    "price_claims_valid": true,
+                    "budget_compliant": true
+                },
+                "invalid_product_ids": [],
+                "price_claims": [
+                    {
+                        "claimed_price": 14999000,
+                        "matches_product_data": true
+                    },
+                    {
+                        "claimed_price": 19999000,
+                        "matches_product_data": true
+                    },
+                    {
+                        "claimed_price": 12999000,
+                        "matches_product_data": true
+                    },
+                    {
+                        "claimed_price": 15999000,
+                        "matches_product_data": true
+                    },
+                    {
+                        "claimed_price": 8999000,
+                        "matches_product_data": true
+                    }
+                ],
+                "budget_violations": [],
+                "referenced_product_ids": [
+                    "LAP-001",
+                    "LAP-002",
+                    "LAP-005",
+                    "LAP-010",
+                    "LAP-017"
+                ],
+                "groundedness_passed": true
+            },
+            "latency_ms": 12715.78,
+            "execution_error": null
+        }
+    ],
+    "evaluation_notes": [
+        "Tool selection is evaluated against the expected tool.",
+        "Tool execution success uses the agent's recorded success flag.",
+        "Groundedness checks product IDs, explicit Rp price claims, and budget compliance for product IDs mentioned in the answer.",
+        "Product information not explicitly stated in the answer is not automatically verified.",
+        "Tool execution results are not exposed in the agent response, so this report does not verify every retrieved product.",
+        "Temporary API and connection errors are retried up to two times.",
+        "Attempt count includes the initial execution and all retries."
+    ]
+}

@@ -1,0 +1,45 @@
+
+[
+    {
+        "scenario_id": "AG-001",
+        "query": "Cari produk AeroBook dengan harga maksimal Rp15 juta.",
+        "expected_tool": "search_products",
+        "expected_constraints": {
+            "category": "laptop",
+            "max_price": 15000000
+        }
+    },
+    {
+        "scenario_id": "AG-002",
+        "query": "Laptop apa yang cocok untuk machine learning dan pengembangan AI?",
+        "expected_tool": "semantic_product_search",
+        "expected_constraints": {
+            "category": "laptop"
+        }
+    },
+    {
+        "scenario_id": "AG-003",
+        "query": "Jelaskan spesifikasi dan keunggulan produk LAP-001.",
+        "expected_tool": "get_product_details",
+        "expected_constraints": {
+            "product_ids": ["LAP-001"]
+        }
+    },
+    {
+        "scenario_id": "AG-004",
+        "query": "Bandingkan LAP-001 dan LAP-002 dari sisi spesifikasi dan performa.",
+        "expected_tool": "compare_products",
+        "expected_constraints": {
+            "product_ids": ["LAP-001", "LAP-002"]
+        }
+    },
+    {
+        "scenario_id": "AG-005",
+        "query": "Rekomendasikan laptop untuk programming dan software development dengan anggaran maksimal Rp20 juta.",
+        "expected_tool": "recommend_products",
+        "expected_constraints": {
+            "category": "laptop",
+            "max_price": 20000000
+        }
+    }
+]

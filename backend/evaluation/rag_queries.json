@@ -1,0 +1,103 @@
+
+[
+  {
+    "query": "Laptop untuk programming dan software development",
+    "relevant_product_ids": ["LAP-001", "LAP-002", "LAP-003", "LAP-005", "LAP-006", "LAP-010", "LAP-013", "LAP-014"]
+  },
+  {
+    "query": "Laptop untuk machine learning dan pengembangan AI",
+    "relevant_product_ids": ["LAP-001", "LAP-009"]
+  },
+  {
+    "query": "Laptop untuk desain grafis dan photo editing",
+    "relevant_product_ids": ["LAP-003", "LAP-015"]
+  },
+  {
+    "query": "Laptop untuk video editing dan content creation",
+    "relevant_product_ids": ["LAP-001", "LAP-003", "LAP-005", "LAP-009", "LAP-017", "LAP-019"]
+  },
+  {
+    "query": "Laptop untuk 3D modeling dan rendering",
+    "relevant_product_ids": ["LAP-003", "LAP-009", "LAP-013", "LAP-019"]
+  },
+  {
+    "query": "Laptop ringan untuk traveling dan mobilitas tinggi",
+    "relevant_product_ids": ["LAP-004", "LAP-006", "LAP-012"]
+  },
+  {
+    "query": "Laptop untuk kebutuhan kuliah dan online learning",
+    "relevant_product_ids": ["LAP-002", "LAP-004", "LAP-006", "LAP-007", "LAP-008", "LAP-012", "LAP-014", "LAP-015", "LAP-016", "LAP-018", "LAP-020"]
+  },
+  {
+    "query": "Laptop untuk pekerjaan kantor dan produktivitas",
+    "relevant_product_ids": ["LAP-002", "LAP-004", "LAP-007", "LAP-011", "LAP-012", "LAP-015", "LAP-020"]
+  },
+  {
+    "query": "Laptop dengan RAM besar untuk menjalankan virtual machine",
+    "relevant_product_ids": ["LAP-010"]
+  },
+  {
+    "query": "Laptop dengan layar OLED untuk pekerjaan visual",
+    "relevant_product_ids": ["LAP-010", "LAP-015"]
+  },
+  {
+    "query": "Laptop gaming dengan dedicated NVIDIA graphics",
+    "relevant_product_ids": ["LAP-005", "LAP-006", "LAP-013", "LAP-014", "LAP-019"]
+  },
+  {
+    "query": "SSD eksternal untuk backup dan transfer file berukuran besar",
+    "relevant_product_ids": ["ACC-004"]
+  },
+  {
+    "query": "Keyboard mekanikal untuk mengetik dan programming",
+    "relevant_product_ids": ["ACC-002"]
+  },
+  {
+    "query": "Mouse wireless untuk produktivitas sehari-hari",
+    "relevant_product_ids": ["ACC-001"]
+  },
+  {
+    "query": "Charger USB-C 65 watt untuk laptop dan smartphone",
+    "relevant_product_ids": ["ACC-003"]
+  },
+  {
+    "query": "Stand laptop adjustable untuk meja kerja",
+    "relevant_product_ids": ["ACC-005"]
+  },
+  {
+    "query": "Headphones dengan noise cancellation untuk musik dan meeting",
+    "relevant_product_ids": ["HPH-001", "HPH-003"]
+  },
+  {
+    "query": "Headphones untuk audio monitoring dan editing audio",
+    "relevant_product_ids": ["HPH-002"]
+  },
+  {
+    "query": "Earbuds wireless untuk telepon dan penggunaan sehari-hari",
+    "relevant_product_ids": ["HPH-003", "HPH-004"]
+  },
+  {
+    "query": "Gaming headset dengan microphone untuk voice chat",
+    "relevant_product_ids": ["HPH-005"]
+  },
+  {
+    "query": "Smartphone dengan kamera bagus untuk fotografi",
+    "relevant_product_ids": ["PHN-001", "PHN-003", "PHN-004", "PHN-008", "PHN-009"]
+  },
+  {
+    "query": "Smartphone untuk mobile gaming dan multitasking",
+    "relevant_product_ids": ["PHN-005"]
+  },
+  {
+    "query": "Smartphone dengan kapasitas baterai besar",
+    "relevant_product_ids": ["PHN-001", "PHN-002", "PHN-003", "PHN-005", "PHN-006", "PHN-009", "PHN-010"]
+  },
+  {
+    "query": "Smartphone dengan penyimpanan internal besar untuk foto dan video",
+    "relevant_product_ids": ["PHN-003", "PHN-007", "PHN-009"]
+  },
+  {
+    "query": "Smartphone layar lipat untuk produktivitas dan multitasking",
+    "relevant_product_ids": ["PHN-007"]
+  }
+]
