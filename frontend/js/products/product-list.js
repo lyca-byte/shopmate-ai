@@ -1,11 +1,35 @@
-import { getProducts } from "../api.js";
+import { getProducts, searchProducts } from "../api.js";
 import { createProductCard } from "./product-card.js";
 
-//  * Loads and displays featured products on the homepage.
+/**
+ * Displays a collection of products inside a container.
+ */
+function displayProducts(productContainer, products) {
+    if (!products || products.length === 0) {
+        const emptyMessage = document.createElement("p");
+        emptyMessage.className = "loading-message";
+        emptyMessage.textContent = "No products found.";
+
+        productContainer.replaceChildren(emptyMessage);
+        return;
+    }
+
+    const productElements = document.createDocumentFragment();
+
+    products.forEach((product) => {
+        const productCard = createProductCard(product);
+        productElements.appendChild(productCard);
+    });
+
+    productContainer.replaceChildren(productElements);
+}
+
+/**
+ * Loads and displays featured products on the homepage.
+ */
 export async function initializeFeaturedProducts() {
     const productContainer = document.getElementById("featured-products");
 
-    // Stop if the featured products container does not exist.
     if (!productContainer) {
         return;
     }
@@ -22,25 +46,7 @@ export async function initializeFeaturedProducts() {
             page_size: 8
         });
 
-        const products = response.items;
-
-        if (!products || products.length === 0) {
-            const emptyMessage = document.createElement("p");
-            emptyMessage.className = "loading-message";
-            emptyMessage.textContent = "No products available at the moment.";
-
-            productContainer.replaceChildren(emptyMessage);
-            return;
-        }
-
-        const productElements = document.createDocumentFragment();
-
-        products.forEach((product) => {
-            const productCard = createProductCard(product);
-            productElements.appendChild(productCard);
-        });
-
-        productContainer.replaceChildren(productElements);
+        displayProducts(productContainer, response.items);
 
     } catch (error) {
         console.error("Failed to load featured products:", error);
@@ -52,4 +58,50 @@ export async function initializeFeaturedProducts() {
 
         productContainer.replaceChildren(errorMessage);
     }
+}
+
+/**
+ * Initializes the homepage product search form.
+ */
+export function initializeHomepageSearch() {
+    const searchForm = document.getElementById("homepage-search-form");
+    const searchInput = document.getElementById("homepage-search-input");
+    const productContainer = document.getElementById("featured-products");
+
+    if (!searchForm || !searchInput || !productContainer) {
+        return;
+    }
+
+    searchForm.addEventListener("submit", async (event) => {
+        event.preventDefault();
+
+        const query = searchInput.value.trim();
+
+        if (!query) {
+            searchInput.focus();
+            return;
+        }
+
+        const loadingMessage = document.createElement("p");
+        loadingMessage.className = "loading-message";
+        loadingMessage.textContent = "Searching products...";
+
+        productContainer.replaceChildren(loadingMessage);
+
+        try {
+            const response = await searchProducts(query, 1, 8);
+
+            displayProducts(productContainer, response.items);
+
+        } catch (error) {
+            console.error("Product search failed:", error);
+
+            const errorMessage = document.createElement("p");
+            errorMessage.className = "loading-message";
+            errorMessage.textContent =
+                "Unable to search products. Please try again later.";
+
+            productContainer.replaceChildren(errorMessage);
+        }
+    });
 }
