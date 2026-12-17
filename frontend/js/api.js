@@ -111,3 +111,27 @@ export async function getProductById(productId) {
 export async function getCategories() {
     return apiRequest("/categories");
 }
+
+
+/**
+ * Sends a message to the ShopMate AI chat endpoint.
+ *
+ * @param {Object} params
+ * @param {string} params.message
+ * @param {string} params.session_id
+ * @param {string|null} params.conversation_id
+ */
+export async function sendChatMessage({
+    message,
+    session_id,
+    conversation_id = null
+}) {
+    return apiRequest("/chat", {
+        method: "POST",
+        body: JSON.stringify({
+            message,
+            session_id,
+            conversation_id
+        })
+    });
+}

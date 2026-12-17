@@ -1,4 +1,3 @@
-
 export function createChatWidget() {
     // Prevent duplicate widget initialization.
     if (document.getElementById("shopmate-chat-widget")) {
@@ -44,20 +43,31 @@ export function createChatWidget() {
                 </button>
             </header>
 
-            <div class="chat-widget-messages" id="chat-widget-messages">
-                <div class="chat-widget-message assistant-message">
-                    Hello! I'm ShopMate AI. How can I help you find the right product?
-                </div>
+            <div
+                class="chat-widget-messages"
+                id="chat-widget-messages"
+                role="log"
+                aria-live="polite"
+                aria-relevant="additions"
+            >
+                <div class="chat-widget-message assistant-message">Hello! I'm ShopMate AI. How can I help you find the right product?</div>
             </div>
 
             <div class="chat-widget-composer">
                 <input
                     type="text"
-                    placeholder="Chat input will be available soon..."
+                    id="chat-widget-input"
+                    placeholder="Ask about products..."
                     aria-label="Chat message"
-                    disabled
+                    autocomplete="off"
                 >
-                <button type="button" disabled aria-label="Send message">
+
+                <button
+                    type="button"
+                    id="chat-widget-send"
+                    aria-label="Send message"
+                    title="Send message"
+                >
                     <span aria-hidden="true">&#10148;</span>
                 </button>
             </div>
@@ -85,6 +95,9 @@ export function createChatWidget() {
         widget,
         toggleButton: widget.querySelector("#chat-widget-toggle"),
         closeButton: widget.querySelector("#chat-widget-close"),
-        panel: widget.querySelector("#chat-widget-panel")
+        panel: widget.querySelector("#chat-widget-panel"),
+        input: widget.querySelector("#chat-widget-input"),
+        sendButton: widget.querySelector("#chat-widget-send"),
+        messagesContainer: widget.querySelector("#chat-widget-messages")
     };
 }
