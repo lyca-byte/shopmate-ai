@@ -1,10 +1,15 @@
+
 import { getProducts, searchProducts } from "../api.js";
 import { createProductCard } from "./product-card.js";
 
 /**
  * Displays a collection of products inside a container.
  */
-function displayProducts(productContainer, products) {
+function displayProducts(
+    productContainer,
+    products,
+    detailPagePath = "pages/product-detail.html"
+) {
     if (!products || products.length === 0) {
         const emptyMessage = document.createElement("p");
         emptyMessage.className = "loading-message";
@@ -17,11 +22,55 @@ function displayProducts(productContainer, products) {
     const productElements = document.createDocumentFragment();
 
     products.forEach((product) => {
-        const productCard = createProductCard(product);
+        const productCard = createProductCard(
+            product,
+            detailPagePath
+        );
+
         productElements.appendChild(productCard);
     });
 
     productContainer.replaceChildren(productElements);
+}
+
+/**
+ * Loads and displays all products on the Products page.
+ */
+export async function initializeProductCatalog() {
+    const productContainer = document.getElementById("product-list");
+
+    if (!productContainer) {
+        return;
+    }
+
+    const loadingMessage = document.createElement("p");
+    loadingMessage.className = "loading-message";
+    loadingMessage.textContent = "Loading products...";
+
+    productContainer.replaceChildren(loadingMessage);
+
+    try {
+        const response = await getProducts({
+            page: 1,
+            page_size: 40
+        });
+
+        displayProducts(
+            productContainer,
+            response.items,
+            "product-detail.html"
+        );
+
+    } catch (error) {
+        console.error("Failed to load product catalog:", error);
+
+        const errorMessage = document.createElement("p");
+        errorMessage.className = "loading-message";
+        errorMessage.textContent =
+            "Unable to load products. Please try again later.";
+
+        productContainer.replaceChildren(errorMessage);
+    }
 }
 
 /**

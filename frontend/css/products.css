@@ -4,43 +4,26 @@
     margin-top: 24px;
 }
 
-/* Product List Container */
+/* Product Grid */
 #product-list {
-    min-height: 250px;
-    padding: 28px;
-
-    background-color: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-radius: 16px;
-
-    box-shadow: 0 4px 16px rgba(29, 40, 76, 0.04);
-
-    transition:
-        border-color 0.2s ease,
-        box-shadow 0.2s ease;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    width: 100%;
 }
 
-#product-list:hover {
-    border-color: var(--color-primary-light);
-    box-shadow: 0 6px 20px rgba(29, 40, 76, 0.07);
-}
-
-/* Product Section Heading */
-
-.product-section h2 {
-    color: var(--color-primary);
-    font-size: 1.5rem;
-    margin-bottom: 20px;
-}
-
-/* Empty State */
+/* Loading and Empty State */
 #product-list > p {
+    grid-column: 1 / -1;
     color: var(--color-text-muted);
     text-align: center;
     padding: 60px 20px;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
 }
 
-/* Product Card Foundation - For Future Implementation */
+/* Product Card */
 .product-card {
     background-color: var(--color-surface);
     border: 1px solid var(--color-border);
@@ -59,16 +42,38 @@
     box-shadow: 0 8px 24px rgba(29, 40, 76, 0.10);
 }
 
+/* Product Image Placeholder */
+.product-card-image {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background-color: #FFFFFF;
+}
+
+.product-image-placeholder {
+    width: 100%;
+    height: 100%;
+    min-height: 180px;
+    background-color: #FFFFFF;
+}
+
+/* Product Information */
+.product-card-content {
+    padding: 18px;
+}
+
+.product-brand {
+    color: var(--color-text-muted);
+    font-size: 0.85rem;
+    margin-bottom: 6px;
+}
+
 .product-card h3 {
     color: var(--color-primary);
+    font-size: 1.1rem;
+    margin-bottom: 10px;
 }
 
-.product-card .product-price {
-    color: var(--color-brand);
-    font-weight: 700;
-}
-
-/* Product Category Badge */
 .product-category {
     display: inline-block;
     padding: 5px 10px;
@@ -81,23 +86,32 @@
     font-weight: 600;
 }
 
-.product-card-image {
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    overflow: hidden;
-    background-color: #FFFFFF;
+.product-card .product-price {
+    color: var(--color-brand);
+    font-weight: 700;
+    margin: 14px 0;
 }
 
-.product-card-image img {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    display: block;
+.product-detail-link {
+    display: inline-block;
+    color: var(--color-primary);
+    font-weight: 600;
+    text-decoration: none;
 }
 
-.product-image-placeholder {
-    width: 100%;
-    height: 100%;
-    min-height: 180px;
-    background-color: #FFFFFF;
+.product-detail-link:hover {
+    color: var(--color-brand);
+}
+
+/* Responsive Grid */
+@media (max-width: 900px) {
+    #product-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    #product-list {
+        grid-template-columns: 1fr;
+    }
 }

@@ -1,4 +1,6 @@
-//  * Formats product prices into Indonesian Rupiah.
+/**
+ * Formats product prices into Indonesian Rupiah.
+ */
 export function formatProductPrice(price) {
     return new Intl.NumberFormat("id-ID", {
         style: "currency",
@@ -8,7 +10,8 @@ export function formatProductPrice(price) {
 }
 
 /**
- * Creates a reusable product card element. *
+ * Creates a reusable product card element.
+ *
  * @param {Object} product
  * @param {string} detailPagePath
  * @returns {HTMLElement}
@@ -20,66 +23,14 @@ export function createProductCard(
     const card = document.createElement("article");
     card.className = "product-card";
 
+    // White placeholder for product images.
     const imageContainer = document.createElement("div");
     imageContainer.className = "product-card-image";
 
-    // if (product.image_url) {
-    //     const image = document.createElement("img");
+    const placeholder = document.createElement("div");
+    placeholder.className = "product-image-placeholder";
 
-    //     // image.src = product.image_url;
-    //     const imageUrl = product.image_url.startsWith("/")
-    //         ? `/frontend${product.image_url}`: product.image_url;
-    //     image.src = imageUrl;
-        
-    //     image.alt = product.name;
-    //     image.loading = "lazy";
-
-    //     image.addEventListener("error", () => {
-    //         image.remove();
-
-    //         const fallback = document.createElement("div");
-    //         fallback.className = "product-image-placeholder";
-    //         fallback.textContent = "Image unavailable";
-
-    //         imageContainer.appendChild(fallback);
-    //     }, { once: true });
-
-    //     imageContainer.appendChild(image);
-    // } else {
-    //     const fallback = document.createElement("div");
-    //     fallback.className = "product-image-placeholder";
-    //     fallback.textContent = "No image available";
-
-    //     imageContainer.appendChild(fallback);
-    // }
-
-    if (product.image_url) {
-    const image = document.createElement("img");
-
-    const imageUrl = product.image_url.startsWith("/")
-        ? `/frontend${product.image_url}`
-        : product.image_url;
-
-    image.src = imageUrl;
-    image.alt = product.name;
-    image.loading = "lazy";
-
-    image.addEventListener("error", () => {
-        image.remove();
-
-        const placeholder = document.createElement("div");
-        placeholder.className = "product-image-placeholder";
-
-        imageContainer.appendChild(placeholder);
-    }, { once: true });
-
-    imageContainer.appendChild(image);
-    } else {
-        const placeholder = document.createElement("div");
-        placeholder.className = "product-image-placeholder";
-
-        imageContainer.appendChild(placeholder);
-    }
+    imageContainer.appendChild(placeholder);
 
     const content = document.createElement("div");
     content.className = "product-card-content";
