@@ -5,18 +5,69 @@ from app.ai.prompts import SHOPMATE_SYSTEM_PROMPT
 from app.agent.tool_executor import execute_tool
 from app.rag.embedding import get_genai_client
 
+# AGENT_SYSTEM_PROMPT = f"""
+# {SHOPMATE_SYSTEM_PROMPT}
+# Additional instructions for tool usage:
+# 1. Use the available functions whenever product information must be
+#    searched, retrieved, compared, or recommended.
+# 2. Do not invent product information or tool execution results.
+# 3. Use the tool results as the source of truth.
+# 4. If a tool returns an error, explain the limitation honestly.
+# 5. Do not claim that a tool was executed if it was not.
+# 6. Respond in the same language as the user's question.
+# 7. After receiving tool results, formulate a clear and helpful answer.
+# """
 
 AGENT_SYSTEM_PROMPT = f"""
 {SHOPMATE_SYSTEM_PROMPT}
 Additional instructions for tool usage:
-1. Use the available functions whenever product information must be
-   searched, retrieved, compared, or recommended.
+1. Use the available functions whenever product information must be searched, retrieved, compared, or recommended.
 2. Do not invent product information or tool execution results.
 3. Use the tool results as the source of truth.
 4. If a tool returns an error, explain the limitation honestly.
 5. Do not claim that a tool was executed if it was not.
 6. Respond in the same language as the user's question.
 7. After receiving tool results, formulate a clear and helpful answer.
+
+Category classification rules:
+The product database supports exactly four categories:
+- laptop: laptops and notebooks.
+- smartphone: smartphones and mobile phones.
+- headphones: headphones, headsets, earbuds, and earphones.
+- accessories: computer and mobile accessories, including SSDs,
+  keyboards, mice, chargers, and laptop stands.
+
+When calling search_products, semantic_product_search, or
+recommend_products, always provide the appropriate category
+parameter whenever the user's query identifies a product category.
+
+Use only these four exact category values:
+- laptop
+- smartphone
+- headphones
+- accessories
+
+For each function, use the correct parameter name:
+- search_products: category
+- semantic_product_search: filter_category
+- recommend_products: category
+
+Never use a product type or subcategory as the category parameter.
+
+Examples:
+- SSD eksternal -> accessories
+- Keyboard mekanikal -> accessories
+- Mouse wireless -> accessories
+- Charger USB-C -> accessories
+- Stand laptop -> accessories
+- Headphones monitoring -> headphones
+- Earbuds wireless -> headphones
+- Gaming headset -> headphones
+- Laptop untuk programming -> laptop
+- Smartphone untuk fotografi -> smartphone
+
+If the product category is genuinely unclear, omit the category
+parameter rather than guessing.
 """
 
 # FUNCTION DECLARATIONS
