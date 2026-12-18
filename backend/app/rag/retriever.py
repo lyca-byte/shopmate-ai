@@ -1,9 +1,6 @@
-
 from typing import Any, Optional
-
 from app.core.supabase import get_supabase_client
 from app.rag.embedding import generate_query_embedding
-
 
 def semantic_search_products(
     query: str,

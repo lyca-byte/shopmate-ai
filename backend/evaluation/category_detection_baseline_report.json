@@ -1,0 +1,430 @@
+{
+    "experiment": "Category Detection Baseline",
+    "description": "Category detection using the existing Agent system prompt and Gemini function declarations.",
+    "model": "gemini-3.5-flash-lite",
+    "total_queries": 25,
+    "metrics": {
+        "total_queries": 25,
+        "correct_predictions": 17,
+        "detected_queries": 17,
+        "accuracy": 0.68,
+        "detection_rate": 0.68,
+        "average_latency_ms": 3712.12,
+        "per_category_accuracy": {
+            "accessories": {
+                "total": 5,
+                "correct": 0,
+                "accuracy": 0.0
+            },
+            "headphones": {
+                "total": 4,
+                "correct": 1,
+                "accuracy": 0.25
+            },
+            "laptop": {
+                "total": 11,
+                "correct": 11,
+                "accuracy": 1.0
+            },
+            "smartphone": {
+                "total": 5,
+                "correct": 5,
+                "accuracy": 1.0
+            }
+        },
+        "confusion_matrix": {
+            "laptop": {
+                "laptop": 11
+            },
+            "accessories": {
+                "undetected": 5
+            },
+            "headphones": {
+                "headphones": 1,
+                "undetected": 3
+            },
+            "smartphone": {
+                "smartphone": 5
+            }
+        }
+    },
+    "results": [
+        {
+            "query": "Laptop untuk programming dan software development",
+            "expected_category": "laptop",
+            "predicted_category": "laptop",
+            "raw_category": "Laptop",
+            "tool_name": "recommend_products",
+            "tool_arguments": {
+                "category": "Laptop",
+                "requirements": "programming dan software development"
+            },
+            "is_detected": true,
+            "is_correct": true,
+            "latency_ms": 7251.96,
+            "error": null
+        },
+        {
+            "query": "Laptop untuk machine learning dan pengembangan AI",
+            "expected_category": "laptop",
+            "predicted_category": "laptop",
+            "raw_category": "Laptop",
+            "tool_name": "semantic_product_search",
+            "tool_arguments": {
+                "query": "machine learning AI pengembangan AI GPU RAM tinggi",
+                "match_count": 5,
+                "filter_category": "Laptop"
+            },
+            "is_detected": true,
+            "is_correct": true,
+            "latency_ms": 5999.32,
+            "error": null
+        },
+        {
+            "query": "Laptop untuk desain grafis dan photo editing",
+            "expected_category": "laptop",
+            "predicted_category": "laptop",
+            "raw_category": "Laptop",
+            "tool_name": "recommend_products",
+            "tool_arguments": {
+                "category": "Laptop",
+                "requirements": "desain grafis dan photo editing"
+            },
+            "is_detected": true,
+            "is_correct": true,
+            "latency_ms": 5424.22,
+            "error": null
+        },
+        {
+            "query": "Laptop untuk video editing dan content creation",
+            "expected_category": "laptop",
+            "predicted_category": "laptop",
+            "raw_category": "Laptop",
+            "tool_name": "recommend_products",
+            "tool_arguments": {
+                "requirements": "video editing and content creation",
+                "category": "Laptop",
+                "match_count": 5
+            },
+            "is_detected": true,
+            "is_correct": true,
+            "latency_ms": 898.02,
+            "error": null
+        },
+        {
+            "query": "Laptop untuk 3D modeling dan rendering",
+            "expected_category": "laptop",
+            "predicted_category": "laptop",
+            "raw_category": "Laptop",
+            "tool_name": "recommend_products",
+            "tool_arguments": {
+                "requirements": "3D modeling and rendering, high performance, GPU, processor",
+                "category": "Laptop"
+            },
+            "is_detected": true,
+            "is_correct": true,
+            "latency_ms": 7270.57,
+            "error": null
+        },
+        {
+            "query": "Laptop ringan untuk traveling dan mobilitas tinggi",
+            "expected_category": "laptop",
+            "predicted_category": "laptop",
+            "raw_category": "Laptop",
+            "tool_name": "recommend_products",
+            "tool_arguments": {
+                "requirements": "Laptop ringan untuk traveling dan mobilitas tinggi",
+                "category": "Laptop"
+            },
+            "is_detected": true,
+            "is_correct": true,
+            "latency_ms": 8282.43,
+            "error": null
+        },
+        {
+            "query": "Laptop untuk kebutuhan kuliah dan online learning",
+            "expected_category": "laptop",
+            "predicted_category": "laptop",
+            "raw_category": "Laptop",
+            "tool_name": "recommend_products",
+            "tool_arguments": {
+                "requirements": "kuliah dan online learning",
+                "category": "Laptop"
+            },
+            "is_detected": true,
+            "is_correct": true,
+            "latency_ms": 5229.57,
+            "error": null
+        },
+        {
+            "query": "Laptop untuk pekerjaan kantor dan produktivitas",
+            "expected_category": "laptop",
+            "predicted_category": "laptop",
+            "raw_category": "Laptop",
+            "tool_name": "recommend_products",
+            "tool_arguments": {
+                "requirements": "pekerjaan kantor dan produktivitas",
+                "category": "Laptop"
+            },
+            "is_detected": true,
+            "is_correct": true,
+            "latency_ms": 1636.06,
+            "error": null
+        },
+        {
+            "query": "Laptop dengan RAM besar untuk menjalankan virtual machine",
+            "expected_category": "laptop",
+            "predicted_category": "laptop",
+            "raw_category": "Laptop",
+            "tool_name": "recommend_products",
+            "tool_arguments": {
+                "requirements": "RAM besar virtual machine",
+                "category": "Laptop"
+            },
+            "is_detected": true,
+            "is_correct": true,
+            "latency_ms": 804.02,
+            "error": null
+        },
+        {
+            "query": "Laptop dengan layar OLED untuk pekerjaan visual",
+            "expected_category": "laptop",
+            "predicted_category": "laptop",
+            "raw_category": "Laptop",
+            "tool_name": "semantic_product_search",
+            "tool_arguments": {
+                "match_count": 5,
+                "filter_category": "Laptop",
+                "query": "OLED layar visual design editing"
+            },
+            "is_detected": true,
+            "is_correct": true,
+            "latency_ms": 821.83,
+            "error": null
+        },
+        {
+            "query": "Laptop gaming dengan dedicated NVIDIA graphics",
+            "expected_category": "laptop",
+            "predicted_category": "laptop",
+            "raw_category": "Laptop",
+            "tool_name": "search_products",
+            "tool_arguments": {
+                "query": "NVIDIA gaming",
+                "category": "Laptop"
+            },
+            "is_detected": true,
+            "is_correct": true,
+            "latency_ms": 611.86,
+            "error": null
+        },
+        {
+            "query": "SSD eksternal untuk backup dan transfer file berukuran besar",
+            "expected_category": "accessories",
+            "predicted_category": null,
+            "raw_category": null,
+            "tool_name": "search_products",
+            "tool_arguments": {
+                "query": "SSD eksternal"
+            },
+            "is_detected": false,
+            "is_correct": false,
+            "latency_ms": 7174.89,
+            "error": null
+        },
+        {
+            "query": "Keyboard mekanikal untuk mengetik dan programming",
+            "expected_category": "accessories",
+            "predicted_category": null,
+            "raw_category": null,
+            "tool_name": "search_products",
+            "tool_arguments": {
+                "query": "keyboard mekanikal"
+            },
+            "is_detected": false,
+            "is_correct": false,
+            "latency_ms": 5226.25,
+            "error": null
+        },
+        {
+            "query": "Mouse wireless untuk produktivitas sehari-hari",
+            "expected_category": "accessories",
+            "predicted_category": null,
+            "raw_category": "Mouse",
+            "tool_name": "search_products",
+            "tool_arguments": {
+                "query": "wireless",
+                "category": "Mouse"
+            },
+            "is_detected": false,
+            "is_correct": false,
+            "latency_ms": 813.05,
+            "error": null
+        },
+        {
+            "query": "Charger USB-C 65 watt untuk laptop dan smartphone",
+            "expected_category": "accessories",
+            "predicted_category": null,
+            "raw_category": null,
+            "tool_name": "search_products",
+            "tool_arguments": {
+                "query": "Charger USB-C 65 watt"
+            },
+            "is_detected": false,
+            "is_correct": false,
+            "latency_ms": 8206.04,
+            "error": null
+        },
+        {
+            "query": "Stand laptop adjustable untuk meja kerja",
+            "expected_category": "accessories",
+            "predicted_category": null,
+            "raw_category": null,
+            "tool_name": "search_products",
+            "tool_arguments": {
+                "query": "stand laptop adjustable"
+            },
+            "is_detected": false,
+            "is_correct": false,
+            "latency_ms": 1127.57,
+            "error": null
+        },
+        {
+            "query": "Headphones dengan noise cancellation untuk musik dan meeting",
+            "expected_category": "headphones",
+            "predicted_category": "headphones",
+            "raw_category": "Headphones",
+            "tool_name": "semantic_product_search",
+            "tool_arguments": {
+                "query": "noise cancellation untuk musik dan meeting",
+                "match_count": 5,
+                "filter_category": "Headphones"
+            },
+            "is_detected": true,
+            "is_correct": true,
+            "latency_ms": 799.74,
+            "error": null
+        },
+        {
+            "query": "Headphones untuk audio monitoring dan editing audio",
+            "expected_category": "headphones",
+            "predicted_category": null,
+            "raw_category": null,
+            "tool_name": "search_products",
+            "tool_arguments": {
+                "query": "headphones monitoring"
+            },
+            "is_detected": false,
+            "is_correct": false,
+            "latency_ms": 760.69,
+            "error": null
+        },
+        {
+            "query": "Earbuds wireless untuk telepon dan penggunaan sehari-hari",
+            "expected_category": "headphones",
+            "predicted_category": null,
+            "raw_category": null,
+            "tool_name": "search_products",
+            "tool_arguments": {
+                "query": "earbuds wireless"
+            },
+            "is_detected": false,
+            "is_correct": false,
+            "latency_ms": 761.62,
+            "error": null
+        },
+        {
+            "query": "Gaming headset dengan microphone untuk voice chat",
+            "expected_category": "headphones",
+            "predicted_category": null,
+            "raw_category": "Headset",
+            "tool_name": "search_products",
+            "tool_arguments": {
+                "query": "gaming headset microphone",
+                "category": "Headset"
+            },
+            "is_detected": false,
+            "is_correct": false,
+            "latency_ms": 7355.44,
+            "error": null
+        },
+        {
+            "query": "Smartphone dengan kamera bagus untuk fotografi",
+            "expected_category": "smartphone",
+            "predicted_category": "smartphone",
+            "raw_category": "Smartphone",
+            "tool_name": "semantic_product_search",
+            "tool_arguments": {
+                "match_count": 5,
+                "filter_category": "Smartphone",
+                "query": "kamera bagus untuk fotografi resolusi tinggi sensor besar optical zoom"
+            },
+            "is_detected": true,
+            "is_correct": true,
+            "latency_ms": 841.85,
+            "error": null
+        },
+        {
+            "query": "Smartphone untuk mobile gaming dan multitasking",
+            "expected_category": "smartphone",
+            "predicted_category": "smartphone",
+            "raw_category": "Smartphone",
+            "tool_name": "recommend_products",
+            "tool_arguments": {
+                "match_count": 5,
+                "requirements": "gaming dan multitasking",
+                "category": "Smartphone"
+            },
+            "is_detected": true,
+            "is_correct": true,
+            "latency_ms": 6348.61,
+            "error": null
+        },
+        {
+            "query": "Smartphone dengan kapasitas baterai besar",
+            "expected_category": "smartphone",
+            "predicted_category": "smartphone",
+            "raw_category": "Smartphone",
+            "tool_name": "recommend_products",
+            "tool_arguments": {
+                "category": "Smartphone",
+                "requirements": "kapasitas baterai besar"
+            },
+            "is_detected": true,
+            "is_correct": true,
+            "latency_ms": 3163.87,
+            "error": null
+        },
+        {
+            "query": "Smartphone dengan penyimpanan internal besar untuk foto dan video",
+            "expected_category": "smartphone",
+            "predicted_category": "smartphone",
+            "raw_category": "Smartphone",
+            "tool_name": "semantic_product_search",
+            "tool_arguments": {
+                "query": "smartphone penyimpanan internal besar memori internal besar untuk foto dan video",
+                "filter_category": "Smartphone",
+                "match_count": 5
+            },
+            "is_detected": true,
+            "is_correct": true,
+            "latency_ms": 5351.82,
+            "error": null
+        },
+        {
+            "query": "Smartphone layar lipat untuk produktivitas dan multitasking",
+            "expected_category": "smartphone",
+            "predicted_category": "smartphone",
+            "raw_category": "Smartphone",
+            "tool_name": "semantic_product_search",
+            "tool_arguments": {
+                "match_count": 5,
+                "filter_category": "Smartphone",
+                "query": "smartphone layar lipat fold multitasking produktivitas"
+            },
+            "is_detected": true,
+            "is_correct": true,
+            "latency_ms": 641.6,
+            "error": null
+        }
+    ]
+}

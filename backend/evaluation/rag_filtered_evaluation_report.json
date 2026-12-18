@@ -1,0 +1,1184 @@
+{
+    "evaluation_configuration": {
+        "category_filtering": true,
+        "top_k": 5,
+        "category_mapping": {
+            "LAP": "laptop",
+            "PHN": "smartphone",
+            "HPH": "headphones",
+            "ACC": "accessories"
+        }
+    },
+    "evaluation_summary": {
+        "total_queries": 25,
+        "top_k": 5,
+        "average_precision_at_5": 0.52,
+        "average_recall_at_5": 0.8802611832611833,
+        "mean_reciprocal_rank": 1.0,
+        "average_latency_ms": 774.0935560010257
+    },
+    "query_results": [
+        {
+            "query_id": 1,
+            "query": "Laptop untuk programming dan software development",
+            "category": "laptop",
+            "relevant_product_ids": [
+                "LAP-001",
+                "LAP-002",
+                "LAP-003",
+                "LAP-005",
+                "LAP-006",
+                "LAP-010",
+                "LAP-013",
+                "LAP-014",
+                "LAP-017"
+            ],
+            "retrieved_product_ids": [
+                "LAP-010",
+                "LAP-001",
+                "LAP-005",
+                "LAP-002",
+                "LAP-017"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "LAP-010",
+                    "similarity": 0.742393722523997
+                },
+                {
+                    "product_id": "LAP-001",
+                    "similarity": 0.740704618239291
+                },
+                {
+                    "product_id": "LAP-005",
+                    "similarity": 0.721803509485951
+                },
+                {
+                    "product_id": "LAP-002",
+                    "similarity": 0.719236071915435
+                },
+                {
+                    "product_id": "LAP-017",
+                    "similarity": 0.715178857206473
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 1.0,
+                "recall_at_5": 0.5555555555555556,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 5
+            },
+            "latency_ms": 1572.45
+        },
+        {
+            "query_id": 2,
+            "query": "Laptop untuk machine learning dan pengembangan AI",
+            "category": "laptop",
+            "relevant_product_ids": [
+                "LAP-001",
+                "LAP-009"
+            ],
+            "retrieved_product_ids": [
+                "LAP-009",
+                "LAP-001",
+                "LAP-013",
+                "LAP-010",
+                "LAP-005"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "LAP-009",
+                    "similarity": 0.766136692671813
+                },
+                {
+                    "product_id": "LAP-001",
+                    "similarity": 0.738149774813207
+                },
+                {
+                    "product_id": "LAP-013",
+                    "similarity": 0.725762712303082
+                },
+                {
+                    "product_id": "LAP-010",
+                    "similarity": 0.719270872666709
+                },
+                {
+                    "product_id": "LAP-005",
+                    "similarity": 0.711337215881917
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.4,
+                "recall_at_5": 1.0,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 2
+            },
+            "latency_ms": 630.04
+        },
+        {
+            "query_id": 3,
+            "query": "Laptop untuk desain grafis dan photo editing",
+            "category": "laptop",
+            "relevant_product_ids": [
+                "LAP-003",
+                "LAP-015"
+            ],
+            "retrieved_product_ids": [
+                "LAP-003",
+                "LAP-017",
+                "LAP-005",
+                "LAP-015",
+                "LAP-019"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "LAP-003",
+                    "similarity": 0.711536919735662
+                },
+                {
+                    "product_id": "LAP-017",
+                    "similarity": 0.710706395903638
+                },
+                {
+                    "product_id": "LAP-005",
+                    "similarity": 0.704212691493778
+                },
+                {
+                    "product_id": "LAP-015",
+                    "similarity": 0.701961337510379
+                },
+                {
+                    "product_id": "LAP-019",
+                    "similarity": 0.69754822971925
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.4,
+                "recall_at_5": 1.0,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 2
+            },
+            "latency_ms": 653.48
+        },
+        {
+            "query_id": 4,
+            "query": "Laptop untuk video editing dan content creation",
+            "category": "laptop",
+            "relevant_product_ids": [
+                "LAP-001",
+                "LAP-003",
+                "LAP-005",
+                "LAP-009",
+                "LAP-017",
+                "LAP-019"
+            ],
+            "retrieved_product_ids": [
+                "LAP-017",
+                "LAP-003",
+                "LAP-019",
+                "LAP-014",
+                "LAP-001"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "LAP-017",
+                    "similarity": 0.736682815708706
+                },
+                {
+                    "product_id": "LAP-003",
+                    "similarity": 0.731675724534225
+                },
+                {
+                    "product_id": "LAP-019",
+                    "similarity": 0.723642298034861
+                },
+                {
+                    "product_id": "LAP-014",
+                    "similarity": 0.715002517460911
+                },
+                {
+                    "product_id": "LAP-001",
+                    "similarity": 0.71490769463902
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.8,
+                "recall_at_5": 0.6666666666666666,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 4
+            },
+            "latency_ms": 929.27
+        },
+        {
+            "query_id": 5,
+            "query": "Laptop untuk 3D modeling dan rendering",
+            "category": "laptop",
+            "relevant_product_ids": [
+                "LAP-003",
+                "LAP-009",
+                "LAP-013",
+                "LAP-019"
+            ],
+            "retrieved_product_ids": [
+                "LAP-019",
+                "LAP-017",
+                "LAP-013",
+                "LAP-009",
+                "LAP-015"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "LAP-019",
+                    "similarity": 0.724926043436626
+                },
+                {
+                    "product_id": "LAP-017",
+                    "similarity": 0.710869388007029
+                },
+                {
+                    "product_id": "LAP-013",
+                    "similarity": 0.705836091514994
+                },
+                {
+                    "product_id": "LAP-009",
+                    "similarity": 0.698777737166291
+                },
+                {
+                    "product_id": "LAP-015",
+                    "similarity": 0.697938622033561
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.6,
+                "recall_at_5": 0.75,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 3
+            },
+            "latency_ms": 743.64
+        },
+        {
+            "query_id": 6,
+            "query": "Laptop ringan untuk traveling dan mobilitas tinggi",
+            "category": "laptop",
+            "relevant_product_ids": [
+                "LAP-004",
+                "LAP-006",
+                "LAP-012",
+                "LAP-002"
+            ],
+            "retrieved_product_ids": [
+                "LAP-012",
+                "LAP-004",
+                "LAP-015",
+                "LAP-007",
+                "LAP-002"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "LAP-012",
+                    "similarity": 0.752191947469059
+                },
+                {
+                    "product_id": "LAP-004",
+                    "similarity": 0.718899677070497
+                },
+                {
+                    "product_id": "LAP-015",
+                    "similarity": 0.709515644552397
+                },
+                {
+                    "product_id": "LAP-007",
+                    "similarity": 0.708043508039803
+                },
+                {
+                    "product_id": "LAP-002",
+                    "similarity": 0.706109486952126
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.6,
+                "recall_at_5": 0.75,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 3
+            },
+            "latency_ms": 674.75
+        },
+        {
+            "query_id": 7,
+            "query": "Laptop untuk kebutuhan kuliah dan online learning",
+            "category": "laptop",
+            "relevant_product_ids": [
+                "LAP-002",
+                "LAP-004",
+                "LAP-006",
+                "LAP-007",
+                "LAP-008",
+                "LAP-012",
+                "LAP-014",
+                "LAP-015",
+                "LAP-016",
+                "LAP-018",
+                "LAP-020"
+            ],
+            "retrieved_product_ids": [
+                "LAP-008",
+                "LAP-016",
+                "LAP-007",
+                "LAP-015",
+                "LAP-002"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "LAP-008",
+                    "similarity": 0.741356469391692
+                },
+                {
+                    "product_id": "LAP-016",
+                    "similarity": 0.72440563955048
+                },
+                {
+                    "product_id": "LAP-007",
+                    "similarity": 0.724111663821672
+                },
+                {
+                    "product_id": "LAP-015",
+                    "similarity": 0.719959910841869
+                },
+                {
+                    "product_id": "LAP-002",
+                    "similarity": 0.717223770989763
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 1.0,
+                "recall_at_5": 0.45454545454545453,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 5
+            },
+            "latency_ms": 685.65
+        },
+        {
+            "query_id": 8,
+            "query": "Laptop untuk pekerjaan kantor dan produktivitas",
+            "category": "laptop",
+            "relevant_product_ids": [
+                "LAP-002",
+                "LAP-004",
+                "LAP-007",
+                "LAP-011",
+                "LAP-012",
+                "LAP-015",
+                "LAP-020",
+                "LAP-018"
+            ],
+            "retrieved_product_ids": [
+                "LAP-007",
+                "LAP-011",
+                "LAP-015",
+                "LAP-020",
+                "LAP-018"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "LAP-007",
+                    "similarity": 0.766403623486277
+                },
+                {
+                    "product_id": "LAP-011",
+                    "similarity": 0.741023878450009
+                },
+                {
+                    "product_id": "LAP-015",
+                    "similarity": 0.731708352773251
+                },
+                {
+                    "product_id": "LAP-020",
+                    "similarity": 0.730064643515808
+                },
+                {
+                    "product_id": "LAP-018",
+                    "similarity": 0.728053751506977
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 1.0,
+                "recall_at_5": 0.625,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 5
+            },
+            "latency_ms": 661.4
+        },
+        {
+            "query_id": 9,
+            "query": "Laptop dengan RAM besar untuk menjalankan virtual machine",
+            "category": "laptop",
+            "relevant_product_ids": [
+                "LAP-010",
+                "LAP-003",
+                "LAP-009",
+                "LAP-013",
+                "LAP-017",
+                "LAP-019"
+            ],
+            "retrieved_product_ids": [
+                "LAP-010",
+                "LAP-017",
+                "LAP-019",
+                "LAP-009",
+                "LAP-013"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "LAP-010",
+                    "similarity": 0.720885095408797
+                },
+                {
+                    "product_id": "LAP-017",
+                    "similarity": 0.712161953788935
+                },
+                {
+                    "product_id": "LAP-019",
+                    "similarity": 0.69820626053572
+                },
+                {
+                    "product_id": "LAP-009",
+                    "similarity": 0.6979540063033
+                },
+                {
+                    "product_id": "LAP-013",
+                    "similarity": 0.690690279138463
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 1.0,
+                "recall_at_5": 0.8333333333333334,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 5
+            },
+            "latency_ms": 733.68
+        },
+        {
+            "query_id": 10,
+            "query": "Laptop dengan layar OLED untuk pekerjaan visual",
+            "category": "laptop",
+            "relevant_product_ids": [
+                "LAP-010",
+                "LAP-015"
+            ],
+            "retrieved_product_ids": [
+                "LAP-015",
+                "LAP-010",
+                "LAP-019",
+                "LAP-017",
+                "LAP-012"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "LAP-015",
+                    "similarity": 0.773008875433677
+                },
+                {
+                    "product_id": "LAP-010",
+                    "similarity": 0.710861331711293
+                },
+                {
+                    "product_id": "LAP-019",
+                    "similarity": 0.710147729384783
+                },
+                {
+                    "product_id": "LAP-017",
+                    "similarity": 0.702428047809891
+                },
+                {
+                    "product_id": "LAP-012",
+                    "similarity": 0.697653463071366
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.4,
+                "recall_at_5": 1.0,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 2
+            },
+            "latency_ms": 786.64
+        },
+        {
+            "query_id": 11,
+            "query": "Laptop gaming dengan dedicated NVIDIA graphics",
+            "category": "laptop",
+            "relevant_product_ids": [
+                "LAP-005",
+                "LAP-006",
+                "LAP-013",
+                "LAP-014",
+                "LAP-019"
+            ],
+            "retrieved_product_ids": [
+                "LAP-013",
+                "LAP-005",
+                "LAP-003",
+                "LAP-014",
+                "LAP-019"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "LAP-013",
+                    "similarity": 0.718566115134003
+                },
+                {
+                    "product_id": "LAP-005",
+                    "similarity": 0.704715499386385
+                },
+                {
+                    "product_id": "LAP-003",
+                    "similarity": 0.701770365240327
+                },
+                {
+                    "product_id": "LAP-014",
+                    "similarity": 0.698497658788542
+                },
+                {
+                    "product_id": "LAP-019",
+                    "similarity": 0.690088602149871
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.8,
+                "recall_at_5": 0.8,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 4
+            },
+            "latency_ms": 785.88
+        },
+        {
+            "query_id": 12,
+            "query": "SSD eksternal untuk backup dan transfer file berukuran besar",
+            "category": "accessories",
+            "relevant_product_ids": [
+                "ACC-004"
+            ],
+            "retrieved_product_ids": [
+                "ACC-004",
+                "ACC-003",
+                "ACC-002",
+                "ACC-001",
+                "ACC-005"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "ACC-004",
+                    "similarity": 0.763059541571612
+                },
+                {
+                    "product_id": "ACC-003",
+                    "similarity": 0.600924178159052
+                },
+                {
+                    "product_id": "ACC-002",
+                    "similarity": 0.587230211097015
+                },
+                {
+                    "product_id": "ACC-001",
+                    "similarity": 0.587178955606446
+                },
+                {
+                    "product_id": "ACC-005",
+                    "similarity": 0.577683686127976
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.2,
+                "recall_at_5": 1.0,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 1
+            },
+            "latency_ms": 648.86
+        },
+        {
+            "query_id": 13,
+            "query": "Keyboard mekanikal untuk mengetik dan programming",
+            "category": "accessories",
+            "relevant_product_ids": [
+                "ACC-002"
+            ],
+            "retrieved_product_ids": [
+                "ACC-002",
+                "ACC-001",
+                "ACC-005",
+                "ACC-004",
+                "ACC-003"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "ACC-002",
+                    "similarity": 0.723256695003337
+                },
+                {
+                    "product_id": "ACC-001",
+                    "similarity": 0.633249940121488
+                },
+                {
+                    "product_id": "ACC-005",
+                    "similarity": 0.608681655319514
+                },
+                {
+                    "product_id": "ACC-004",
+                    "similarity": 0.606557326845377
+                },
+                {
+                    "product_id": "ACC-003",
+                    "similarity": 0.585381093477679
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.2,
+                "recall_at_5": 1.0,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 1
+            },
+            "latency_ms": 669.26
+        },
+        {
+            "query_id": 14,
+            "query": "Mouse wireless untuk produktivitas sehari-hari",
+            "category": "accessories",
+            "relevant_product_ids": [
+                "ACC-001"
+            ],
+            "retrieved_product_ids": [
+                "ACC-001",
+                "ACC-002",
+                "ACC-005",
+                "ACC-004",
+                "ACC-003"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "ACC-001",
+                    "similarity": 0.76398361581284
+                },
+                {
+                    "product_id": "ACC-002",
+                    "similarity": 0.640742892410882
+                },
+                {
+                    "product_id": "ACC-005",
+                    "similarity": 0.635584905753556
+                },
+                {
+                    "product_id": "ACC-004",
+                    "similarity": 0.632612634381489
+                },
+                {
+                    "product_id": "ACC-003",
+                    "similarity": 0.60734428786666
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.2,
+                "recall_at_5": 1.0,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 1
+            },
+            "latency_ms": 716.7
+        },
+        {
+            "query_id": 15,
+            "query": "Charger USB-C 65 watt untuk laptop dan smartphone",
+            "category": "accessories",
+            "relevant_product_ids": [
+                "ACC-003"
+            ],
+            "retrieved_product_ids": [
+                "ACC-003",
+                "ACC-004",
+                "ACC-001",
+                "ACC-002",
+                "ACC-005"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "ACC-003",
+                    "similarity": 0.802487385432379
+                },
+                {
+                    "product_id": "ACC-004",
+                    "similarity": 0.626384835921498
+                },
+                {
+                    "product_id": "ACC-001",
+                    "similarity": 0.617238266169455
+                },
+                {
+                    "product_id": "ACC-002",
+                    "similarity": 0.617069350213496
+                },
+                {
+                    "product_id": "ACC-005",
+                    "similarity": 0.608053782142026
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.2,
+                "recall_at_5": 1.0,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 1
+            },
+            "latency_ms": 662.47
+        },
+        {
+            "query_id": 16,
+            "query": "Stand laptop adjustable untuk meja kerja",
+            "category": "accessories",
+            "relevant_product_ids": [
+                "ACC-005"
+            ],
+            "retrieved_product_ids": [
+                "ACC-005",
+                "ACC-002",
+                "ACC-001",
+                "ACC-003",
+                "ACC-004"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "ACC-005",
+                    "similarity": 0.766808074377017
+                },
+                {
+                    "product_id": "ACC-002",
+                    "similarity": 0.649330148630769
+                },
+                {
+                    "product_id": "ACC-001",
+                    "similarity": 0.631514817259678
+                },
+                {
+                    "product_id": "ACC-003",
+                    "similarity": 0.624871356959464
+                },
+                {
+                    "product_id": "ACC-004",
+                    "similarity": 0.616490035249651
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.2,
+                "recall_at_5": 1.0,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 1
+            },
+            "latency_ms": 633.46
+        },
+        {
+            "query_id": 17,
+            "query": "Headphones dengan noise cancellation untuk musik dan meeting",
+            "category": "headphones",
+            "relevant_product_ids": [
+                "HPH-001",
+                "HPH-003"
+            ],
+            "retrieved_product_ids": [
+                "HPH-001",
+                "HPH-002",
+                "HPH-003",
+                "HPH-005",
+                "HPH-004"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "HPH-001",
+                    "similarity": 0.742124931080236
+                },
+                {
+                    "product_id": "HPH-002",
+                    "similarity": 0.707890398104428
+                },
+                {
+                    "product_id": "HPH-003",
+                    "similarity": 0.70106017059723
+                },
+                {
+                    "product_id": "HPH-005",
+                    "similarity": 0.690598448499554
+                },
+                {
+                    "product_id": "HPH-004",
+                    "similarity": 0.672404525340005
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.4,
+                "recall_at_5": 1.0,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 2
+            },
+            "latency_ms": 761.64
+        },
+        {
+            "query_id": 18,
+            "query": "Headphones untuk audio monitoring dan editing audio",
+            "category": "headphones",
+            "relevant_product_ids": [
+                "HPH-002"
+            ],
+            "retrieved_product_ids": [
+                "HPH-002",
+                "HPH-001",
+                "HPH-005",
+                "HPH-003",
+                "HPH-004"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "HPH-002",
+                    "similarity": 0.733926521563704
+                },
+                {
+                    "product_id": "HPH-001",
+                    "similarity": 0.686483336166192
+                },
+                {
+                    "product_id": "HPH-005",
+                    "similarity": 0.663429724682728
+                },
+                {
+                    "product_id": "HPH-003",
+                    "similarity": 0.658647218906301
+                },
+                {
+                    "product_id": "HPH-004",
+                    "similarity": 0.641606569316573
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.2,
+                "recall_at_5": 1.0,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 1
+            },
+            "latency_ms": 643.0
+        },
+        {
+            "query_id": 19,
+            "query": "Earbuds wireless untuk telepon dan penggunaan sehari-hari",
+            "category": "headphones",
+            "relevant_product_ids": [
+                "HPH-003",
+                "HPH-004"
+            ],
+            "retrieved_product_ids": [
+                "HPH-003",
+                "HPH-004",
+                "HPH-001",
+                "HPH-002",
+                "HPH-005"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "HPH-003",
+                    "similarity": 0.722608014549944
+                },
+                {
+                    "product_id": "HPH-004",
+                    "similarity": 0.719709397591942
+                },
+                {
+                    "product_id": "HPH-001",
+                    "similarity": 0.662735001451648
+                },
+                {
+                    "product_id": "HPH-002",
+                    "similarity": 0.658977603474204
+                },
+                {
+                    "product_id": "HPH-005",
+                    "similarity": 0.620644395976592
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.4,
+                "recall_at_5": 1.0,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 2
+            },
+            "latency_ms": 786.09
+        },
+        {
+            "query_id": 20,
+            "query": "Gaming headset dengan microphone untuk voice chat",
+            "category": "headphones",
+            "relevant_product_ids": [
+                "HPH-005"
+            ],
+            "retrieved_product_ids": [
+                "HPH-005",
+                "HPH-002",
+                "HPH-001",
+                "HPH-003",
+                "HPH-004"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "HPH-005",
+                    "similarity": 0.76354287740413
+                },
+                {
+                    "product_id": "HPH-002",
+                    "similarity": 0.685188503094817
+                },
+                {
+                    "product_id": "HPH-001",
+                    "similarity": 0.683788805989475
+                },
+                {
+                    "product_id": "HPH-003",
+                    "similarity": 0.649380403482801
+                },
+                {
+                    "product_id": "HPH-004",
+                    "similarity": 0.645688212161707
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.2,
+                "recall_at_5": 1.0,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 1
+            },
+            "latency_ms": 756.55
+        },
+        {
+            "query_id": 21,
+            "query": "Smartphone dengan kamera bagus untuk fotografi",
+            "category": "smartphone",
+            "relevant_product_ids": [
+                "PHN-001",
+                "PHN-003",
+                "PHN-004",
+                "PHN-008",
+                "PHN-009"
+            ],
+            "retrieved_product_ids": [
+                "PHN-003",
+                "PHN-009",
+                "PHN-008",
+                "PHN-004",
+                "PHN-001"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "PHN-003",
+                    "similarity": 0.729520762573548
+                },
+                {
+                    "product_id": "PHN-009",
+                    "similarity": 0.719114845955034
+                },
+                {
+                    "product_id": "PHN-008",
+                    "similarity": 0.716177964582752
+                },
+                {
+                    "product_id": "PHN-004",
+                    "similarity": 0.715395390961783
+                },
+                {
+                    "product_id": "PHN-001",
+                    "similarity": 0.704097292838702
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 1.0,
+                "recall_at_5": 1.0,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 5
+            },
+            "latency_ms": 863.88
+        },
+        {
+            "query_id": 22,
+            "query": "Smartphone untuk mobile gaming dan multitasking",
+            "category": "smartphone",
+            "relevant_product_ids": [
+                "PHN-005"
+            ],
+            "retrieved_product_ids": [
+                "PHN-005",
+                "PHN-001",
+                "PHN-009",
+                "PHN-002",
+                "PHN-007"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "PHN-005",
+                    "similarity": 0.758806371388759
+                },
+                {
+                    "product_id": "PHN-001",
+                    "similarity": 0.708347473590457
+                },
+                {
+                    "product_id": "PHN-009",
+                    "similarity": 0.70724463832689
+                },
+                {
+                    "product_id": "PHN-002",
+                    "similarity": 0.706767646879288
+                },
+                {
+                    "product_id": "PHN-007",
+                    "similarity": 0.706404425941046
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.2,
+                "recall_at_5": 1.0,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 1
+            },
+            "latency_ms": 614.68
+        },
+        {
+            "query_id": 23,
+            "query": "Smartphone dengan kapasitas baterai besar",
+            "category": "smartphone",
+            "relevant_product_ids": [
+                "PHN-001",
+                "PHN-002",
+                "PHN-003",
+                "PHN-005",
+                "PHN-006",
+                "PHN-009",
+                "PHN-010"
+            ],
+            "retrieved_product_ids": [
+                "PHN-005",
+                "PHN-009",
+                "PHN-007",
+                "PHN-001",
+                "PHN-006"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "PHN-005",
+                    "similarity": 0.717083954658842
+                },
+                {
+                    "product_id": "PHN-009",
+                    "similarity": 0.711229879908713
+                },
+                {
+                    "product_id": "PHN-007",
+                    "similarity": 0.688074651519375
+                },
+                {
+                    "product_id": "PHN-001",
+                    "similarity": 0.687135052621882
+                },
+                {
+                    "product_id": "PHN-006",
+                    "similarity": 0.68592547264356
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.8,
+                "recall_at_5": 0.5714285714285714,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 4
+            },
+            "latency_ms": 1436.28
+        },
+        {
+            "query_id": 24,
+            "query": "Smartphone dengan penyimpanan internal besar untuk foto dan video",
+            "category": "smartphone",
+            "relevant_product_ids": [
+                "PHN-003",
+                "PHN-007",
+                "PHN-009"
+            ],
+            "retrieved_product_ids": [
+                "PHN-009",
+                "PHN-003",
+                "PHN-007",
+                "PHN-005",
+                "PHN-008"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "PHN-009",
+                    "similarity": 0.751416944308136
+                },
+                {
+                    "product_id": "PHN-003",
+                    "similarity": 0.708616262904591
+                },
+                {
+                    "product_id": "PHN-007",
+                    "similarity": 0.703153107268444
+                },
+                {
+                    "product_id": "PHN-005",
+                    "similarity": 0.698279962716855
+                },
+                {
+                    "product_id": "PHN-008",
+                    "similarity": 0.697543953606764
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.6,
+                "recall_at_5": 1.0,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 3
+            },
+            "latency_ms": 646.96
+        },
+        {
+            "query_id": 25,
+            "query": "Smartphone layar lipat untuk produktivitas dan multitasking",
+            "category": "smartphone",
+            "relevant_product_ids": [
+                "PHN-007"
+            ],
+            "retrieved_product_ids": [
+                "PHN-007",
+                "PHN-005",
+                "PHN-008",
+                "PHN-003",
+                "PHN-001"
+            ],
+            "retrieved_products": [
+                {
+                    "product_id": "PHN-007",
+                    "similarity": 0.742685886856833
+                },
+                {
+                    "product_id": "PHN-005",
+                    "similarity": 0.674210017478536
+                },
+                {
+                    "product_id": "PHN-008",
+                    "similarity": 0.673751938449534
+                },
+                {
+                    "product_id": "PHN-003",
+                    "similarity": 0.664282129880852
+                },
+                {
+                    "product_id": "PHN-001",
+                    "similarity": 0.6628348090793
+                }
+            ],
+            "metrics": {
+                "precision_at_5": 0.2,
+                "recall_at_5": 1.0,
+                "reciprocal_rank": 1.0,
+                "relevant_hits": 1
+            },
+            "latency_ms": 655.63
+        }
+    ]
+}

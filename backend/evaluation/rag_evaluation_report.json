@@ -2,10 +2,10 @@
     "evaluation_summary": {
         "total_queries": 25,
         "top_k": 5,
-        "average_precision_at_5": 0.464,
-        "average_recall_at_5": 0.8792294372294372,
+        "average_precision_at_5": 0.52,
+        "average_recall_at_5": 0.8802611832611833,
         "mean_reciprocal_rank": 1.0,
-        "average_latency_ms": 770.8547640000324
+        "average_latency_ms": 733.2578079990344
     },
     "query_results": [
         {
@@ -19,7 +19,8 @@
                 "LAP-006",
                 "LAP-010",
                 "LAP-013",
-                "LAP-014"
+                "LAP-014",
+                "LAP-017"
             ],
             "retrieved_product_ids": [
                 "LAP-010",
@@ -51,12 +52,12 @@
                 }
             ],
             "metrics": {
-                "precision_at_5": 0.8,
-                "recall_at_5": 0.5,
+                "precision_at_5": 1.0,
+                "recall_at_5": 0.5555555555555556,
                 "reciprocal_rank": 1.0,
-                "relevant_hits": 4
+                "relevant_hits": 5
             },
-            "latency_ms": 2732.6
+            "latency_ms": 2196.08
         },
         {
             "query_id": 2,
@@ -100,7 +101,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 2
             },
-            "latency_ms": 662.1
+            "latency_ms": 673.15
         },
         {
             "query_id": 3,
@@ -144,7 +145,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 2
             },
-            "latency_ms": 684.64
+            "latency_ms": 602.53
         },
         {
             "query_id": 4,
@@ -192,7 +193,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 4
             },
-            "latency_ms": 631.45
+            "latency_ms": 646.63
         },
         {
             "query_id": 5,
@@ -238,7 +239,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 3
             },
-            "latency_ms": 647.16
+            "latency_ms": 771.02
         },
         {
             "query_id": 6,
@@ -246,7 +247,8 @@
             "relevant_product_ids": [
                 "LAP-004",
                 "LAP-006",
-                "LAP-012"
+                "LAP-012",
+                "LAP-002"
             ],
             "retrieved_product_ids": [
                 "LAP-012",
@@ -278,12 +280,12 @@
                 }
             ],
             "metrics": {
-                "precision_at_5": 0.4,
-                "recall_at_5": 0.6666666666666666,
+                "precision_at_5": 0.6,
+                "recall_at_5": 0.75,
                 "reciprocal_rank": 1.0,
-                "relevant_hits": 2
+                "relevant_hits": 3
             },
-            "latency_ms": 692.95
+            "latency_ms": 696.38
         },
         {
             "query_id": 7,
@@ -336,7 +338,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 5
             },
-            "latency_ms": 681.66
+            "latency_ms": 677.69
         },
         {
             "query_id": 8,
@@ -348,7 +350,8 @@
                 "LAP-011",
                 "LAP-012",
                 "LAP-015",
-                "LAP-020"
+                "LAP-020",
+                "LAP-018"
             ],
             "retrieved_product_ids": [
                 "LAP-007",
@@ -380,18 +383,23 @@
                 }
             ],
             "metrics": {
-                "precision_at_5": 0.8,
-                "recall_at_5": 0.5714285714285714,
+                "precision_at_5": 1.0,
+                "recall_at_5": 0.625,
                 "reciprocal_rank": 1.0,
-                "relevant_hits": 4
+                "relevant_hits": 5
             },
-            "latency_ms": 693.81
+            "latency_ms": 756.06
         },
         {
             "query_id": 9,
             "query": "Laptop dengan RAM besar untuk menjalankan virtual machine",
             "relevant_product_ids": [
-                "LAP-010"
+                "LAP-010",
+                "LAP-003",
+                "LAP-009",
+                "LAP-013",
+                "LAP-017",
+                "LAP-019"
             ],
             "retrieved_product_ids": [
                 "LAP-010",
@@ -423,12 +431,12 @@
                 }
             ],
             "metrics": {
-                "precision_at_5": 0.2,
-                "recall_at_5": 1.0,
+                "precision_at_5": 1.0,
+                "recall_at_5": 0.8333333333333334,
                 "reciprocal_rank": 1.0,
-                "relevant_hits": 1
+                "relevant_hits": 5
             },
-            "latency_ms": 830.31
+            "latency_ms": 711.22
         },
         {
             "query_id": 10,
@@ -472,7 +480,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 2
             },
-            "latency_ms": 1505.65
+            "latency_ms": 707.01
         },
         {
             "query_id": 11,
@@ -519,7 +527,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 4
             },
-            "latency_ms": 728.07
+            "latency_ms": 660.76
         },
         {
             "query_id": 12,
@@ -562,7 +570,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 1
             },
-            "latency_ms": 657.8
+            "latency_ms": 664.23
         },
         {
             "query_id": 13,
@@ -605,7 +613,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 1
             },
-            "latency_ms": 576.34
+            "latency_ms": 591.81
         },
         {
             "query_id": 14,
@@ -648,7 +656,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 1
             },
-            "latency_ms": 562.26
+            "latency_ms": 707.88
         },
         {
             "query_id": 15,
@@ -691,7 +699,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 1
             },
-            "latency_ms": 701.71
+            "latency_ms": 680.01
         },
         {
             "query_id": 16,
@@ -734,7 +742,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 1
             },
-            "latency_ms": 560.99
+            "latency_ms": 601.89
         },
         {
             "query_id": 17,
@@ -778,7 +786,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 2
             },
-            "latency_ms": 594.85
+            "latency_ms": 725.94
         },
         {
             "query_id": 18,
@@ -821,7 +829,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 1
             },
-            "latency_ms": 551.74
+            "latency_ms": 707.65
         },
         {
             "query_id": 19,
@@ -865,7 +873,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 2
             },
-            "latency_ms": 582.01
+            "latency_ms": 653.55
         },
         {
             "query_id": 20,
@@ -908,7 +916,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 1
             },
-            "latency_ms": 552.82
+            "latency_ms": 607.52
         },
         {
             "query_id": 21,
@@ -955,7 +963,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 5
             },
-            "latency_ms": 1103.7
+            "latency_ms": 648.12
         },
         {
             "query_id": 22,
@@ -998,7 +1006,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 1
             },
-            "latency_ms": 549.37
+            "latency_ms": 689.8
         },
         {
             "query_id": 23,
@@ -1047,7 +1055,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 4
             },
-            "latency_ms": 580.45
+            "latency_ms": 584.59
         },
         {
             "query_id": 24,
@@ -1092,7 +1100,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 3
             },
-            "latency_ms": 647.78
+            "latency_ms": 672.22
         },
         {
             "query_id": 25,
@@ -1135,7 +1143,7 @@
                 "reciprocal_rank": 1.0,
                 "relevant_hits": 1
             },
-            "latency_ms": 559.16
+            "latency_ms": 697.7
         }
     ]
 }
