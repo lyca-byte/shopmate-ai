@@ -5,7 +5,6 @@ from supabase import Client
 
 
 class ProductRepository:
-
     def __init__(self, supabase: Client):
         self.supabase = supabase
 
@@ -17,7 +16,6 @@ class ProductRepository:
         page: int = 1,
         page_size: int = 10
     ) -> Dict[str, Any]:
-
         offset = (page - 1) * page_size
 
         query = (
@@ -51,7 +49,6 @@ class ProductRepository:
         self,
         product_id: str
     ) -> Optional[Dict[str, Any]]:
-
         response = (
             self.supabase
             .table("products")
@@ -70,16 +67,23 @@ class ProductRepository:
         self,
         query_text: str,
         page: int = 1,
-        page_size: int = 10
-    ) -> Dict[str, Any]:
-
+        page_size: int = 10,
+    ) -> dict:
         offset = (page - 1) * page_size
+        search_pattern = f"%{query_text.strip()}%"
 
         response = (
             self.supabase
             .table("products")
             .select("*", count="exact")
-            .ilike("name", f"%{query_text}%")
+            .or_(
+                ",".join([
+                    f"name.ilike.{search_pattern}",
+                    f"brand.ilike.{search_pattern}",
+                    f"category.ilike.{search_pattern}",
+                    f"description.ilike.{search_pattern}",
+                ])
+            )
             .order("name")
             .range(offset, offset + page_size - 1)
             .execute()
@@ -91,7 +95,6 @@ class ProductRepository:
         }
 
     def get_categories(self) -> List[str]:
-
         response = (
             self.supabase
             .table("products")

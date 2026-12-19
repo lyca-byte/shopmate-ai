@@ -13,6 +13,7 @@ def mock_supabase():
     # Configure Supabase query chaining.
     query.select.return_value = query
     query.ilike.return_value = query
+    query.or_.return_value = query
     query.gte.return_value = query
     query.lte.return_value = query
     query.eq.return_value = query
@@ -79,6 +80,7 @@ def test_get_products_with_filters(mock_supabase, repository):
     query.lte.assert_called_once_with("price", 20000000)
     query.range.assert_called_once_with(5, 9)
 
+
 def test_search_products_success(mock_supabase, repository):
     _, query = mock_supabase
 
@@ -100,12 +102,15 @@ def test_search_products_success(mock_supabase, repository):
     assert result["items"] == products
     assert result["total"] == 1
 
-    query.ilike.assert_called_once_with(
-        "name",
-        "%NovaBook%"
+    query.or_.assert_called_once_with(
+        "name.ilike.%NovaBook%,"
+        "brand.ilike.%NovaBook%,"
+        "category.ilike.%NovaBook%,"
+        "description.ilike.%NovaBook%"
     )
 
     query.range.assert_called_once_with(0, 9)
+
 
 def test_get_product_by_id_success(mock_supabase, repository):
     _, query = mock_supabase
