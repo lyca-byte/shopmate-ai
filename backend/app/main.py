@@ -1,3 +1,4 @@
+import os
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 from app.api.routes import chat, conversations
@@ -9,15 +10,26 @@ app = FastAPI(
     version="1.0.0"
 )
 
-# CORS configuration for local frontend development.
+# CORS configuration
 origins = [
     "http://127.0.0.1:5500",
     "http://localhost:5500",
 ]
 
+frontend_urls = os.getenv("FRONTEND_URL", "")
+
+if frontend_urls:
+    additional_origins = [
+        url.strip().rstrip("/")
+        for url in frontend_urls.split(",")
+        if url.strip()
+    ]
+
+    origins.extend(additional_origins)
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=origins,
+    allow_origins=list(set(origins)),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],

@@ -1,38 +1,26 @@
-
 import os
 from pathlib import Path
-
 from dotenv import load_dotenv
 from google import genai
 from google.genai import types
-
 
 # Load environment variables from backend/.env
 BACKEND_DIR = Path(__file__).resolve().parents[2]
 ENV_FILE = BACKEND_DIR / ".env"
 
-load_dotenv(dotenv_path=ENV_FILE, override=True)
-
+load_dotenv(dotenv_path=ENV_FILE, override=False)
 
 # Embedding configuration
 EMBEDDING_MODEL = "gemini-embedding-001"
 EMBEDDING_DIMENSION = 768
 
-
 def get_genai_client() -> genai.Client:
-    """
-    Initialize Google Gen AI client using GEMINI_API_KEY.
-    """
-
+    """Initialize Google Gen AI client using GEMINI_API_KEY."""
     api_key = os.getenv("GEMINI_API_KEY")
 
     if not api_key:
-        raise RuntimeError(
-            "GEMINI_API_KEY is missing or empty in backend/.env."
-        )
-
+        raise RuntimeError("GEMINI_API_KEY is missing or empty")
     return genai.Client(api_key=api_key)
-
 
 def generate_embedding(
     text: str,
@@ -40,7 +28,6 @@ def generate_embedding(
 ) -> list[float]:
     """
     Generate an embedding vector from text using Gemini.
-
     Args:
         text: Text to convert into an embedding.
         task_type: RETRIEVAL_DOCUMENT or RETRIEVAL_QUERY.
@@ -58,9 +45,7 @@ def generate_embedding(
     }
 
     if task_type not in allowed_task_types:
-        raise ValueError(
-            f"Unsupported task type: {task_type}"
-        )
+        raise ValueError(f"Unsupported task type: {task_type}")
 
     client = get_genai_client()
 
